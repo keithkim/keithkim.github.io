@@ -11,6 +11,41 @@ var lastLoadedVideoUrl = null;
 var lastLoadedVideoStartAt = null;
 var videoFallbackAttempts = 0;
 var VIDEO_FALLBACK_MAX_ATTEMPTS = 5;
+var captionsHooksAttached = false;
+var videoBackgrounds = null;
+
+/* cc_load_policy=0 cannot force captions off (viewer prefs / "captions while muted"). */
+function disableYouTubeCaptions(instance) {
+    var player = instance && instance.player;
+    if (!player) return;
+    try {
+        if (typeof player.setOption === "function") {
+            player.setOption("captions", "track", {});
+        }
+    } catch (e) { /* captions module may not be ready yet */ }
+    try {
+        if (typeof player.unloadModule === "function") {
+            player.unloadModule("captions");
+            player.unloadModule("cc");
+        }
+    } catch (e) { /* ignore */ }
+}
+
+function attachCaptionDisableHooks(instance) {
+    var player = instance && instance.player;
+    if (!player || captionsHooksAttached) return;
+    captionsHooksAttached = true;
+    var clear = function() { disableYouTubeCaptions(instance); };
+    try {
+        /* onApiChange fires when captions module loads; avoid unloading on every state change */
+        if (typeof player.addEventListener === "function") {
+            player.addEventListener("onApiChange", clear);
+        }
+    } catch (e) { /* ignore */ }
+    clear();
+    setTimeout(clear, 500);
+    setTimeout(clear, 2000);
+}
 
 function scheduleVideoFailureCheck(instance) {
     if (videoFailureCheckTimeout) clearTimeout(videoFailureCheckTimeout);
@@ -32,14 +67,17 @@ function scheduleVideoFailureCheck(instance) {
             if (result.startAt != null && typeof instance.setStartAt === 'function') {
                 instance.setStartAt(result.startAt);
             }
+            disableYouTubeCaptions(instance);
             scheduleVideoFailureCheck(instance);
         }
     }, 5000);
 }
 
 function initVideoBackground() {
-    if (!$('[data-vbg]').length) return;
+    var ytEl = document.getElementById('yt-background');
+    if (!ytEl || typeof VideoBackgrounds === 'undefined') return;
     videoFallbackAttempts = 0;
+    captionsHooksAttached = false;
     /* Season-based video (New York): pick random video for current season */
     var videoResult = (typeof SeasonVideo !== 'undefined' && SeasonVideo.getVideoUrl)
         ? SeasonVideo.getVideoUrl()
@@ -48,61 +86,63 @@ function initVideoBackground() {
     var videoStartAt = (videoResult && videoResult.startAt != null) ? videoResult.startAt : undefined;
     lastLoadedVideoUrl = videoUrl;
     lastLoadedVideoStartAt = videoStartAt;
-    $('#yt-background').attr('data-vbg', videoUrl);
-    if (videoStartAt != null) $('#yt-background').attr('data-vbg-start-at', videoStartAt);
-    /* Start muted so Chrome/Brave allow autoplay (like Textomy); any key toggles mute/unmute */
-    $('[data-vbg]').youtube_background({ muted: true });
-    $('#yt-background').on('video-background-ready', function() {
+    ytEl.setAttribute('data-vbg', videoUrl);
+    if (videoStartAt != null) {
+        ytEl.setAttribute('data-vbg-start-at', String(videoStartAt));
+    } else {
+        ytEl.removeAttribute('data-vbg-start-at');
+    }
+    /* youtube-background 2.x: factory API (vendored); keep instance — it no longer sets window.VIDEO_BACKGROUNDS */
+    videoBackgrounds = new VideoBackgrounds('#yt-background', { muted: true });
+    ytEl.addEventListener('video-background-ready', function onVideoReady() {
         console.log('Video playing:', lastLoadedVideoUrl);
         TweenMax.fromTo($(".bg-cover"), 0.25, {autoAlpha: 0}, {autoAlpha: 1});
-        var ytEl = document.getElementById('yt-background');
-        if (typeof VIDEO_BACKGROUNDS !== 'undefined' && ytEl) {
-            var instance = VIDEO_BACKGROUNDS.get(ytEl);
-            if (instance) {
-                if (lastLoadedVideoStartAt != null && typeof instance.seekTo === 'function') {
-                    instance.seekTo(lastLoadedVideoStartAt);
-                }
-                scheduleVideoFailureCheck(instance);
-                document.addEventListener('keydown', function(e) {
-                    if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
-                    var isEnter = (e.key === 'Enter' || e.keyCode === 13);
-                    if (isEnter) {
-                        e.preventDefault();
-                        var result = (typeof SeasonVideo !== 'undefined' && SeasonVideo.getRandomVideoUrl)
-                            ? SeasonVideo.getRandomVideoUrl() : null;
-                        if (result && result.url) {
-                            videoFallbackAttempts = 0;
-                            lastLoadedVideoUrl = result.url;
-                            lastLoadedVideoStartAt = result.startAt != null ? result.startAt : undefined;
-                            if (videoFailureCheckTimeout) clearTimeout(videoFailureCheckTimeout);
-                            videoFailureCheckTimeout = null;
-                            instance.setSource(result.url);
-                            if (result.startAt != null && typeof instance.setStartAt === 'function') {
-                                instance.setStartAt(result.startAt);
-                            }
-                            scheduleVideoFailureCheck(instance);
-                        }
-                        return;
-                    }
-                    e.preventDefault();
-                    if (instance.muted) {
-                        instance.unmute();
-                    } else {
-                        instance.mute();
-                    }
-                });
-                document.addEventListener('click', function(e) {
-                    if (/^(A|INPUT|TEXTAREA|SELECT|BUTTON)$/.test(e.target.tagName)) return;
-                    if (e.target.closest && e.target.closest('a')) return;
-                    e.preventDefault();
-                    if (instance.muted) {
-                        instance.unmute();
-                    } else {
-                        instance.mute();
-                    }
-                });
-            }
+        var instance = videoBackgrounds && videoBackgrounds.get(ytEl);
+        if (!instance) return;
+        if (lastLoadedVideoStartAt != null && typeof instance.seekTo === 'function') {
+            instance.seekTo(lastLoadedVideoStartAt);
         }
+        attachCaptionDisableHooks(instance);
+        scheduleVideoFailureCheck(instance);
+        document.addEventListener('keydown', function(e) {
+            if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+            var isEnter = (e.key === 'Enter' || e.keyCode === 13);
+            if (isEnter) {
+                e.preventDefault();
+                var result = (typeof SeasonVideo !== 'undefined' && SeasonVideo.getRandomVideoUrl)
+                    ? SeasonVideo.getRandomVideoUrl() : null;
+                if (result && result.url) {
+                    videoFallbackAttempts = 0;
+                    lastLoadedVideoUrl = result.url;
+                    lastLoadedVideoStartAt = result.startAt != null ? result.startAt : undefined;
+                    if (videoFailureCheckTimeout) clearTimeout(videoFailureCheckTimeout);
+                    videoFailureCheckTimeout = null;
+                    instance.setSource(result.url);
+                    if (result.startAt != null && typeof instance.setStartAt === 'function') {
+                        instance.setStartAt(result.startAt);
+                    }
+                    disableYouTubeCaptions(instance);
+                    scheduleVideoFailureCheck(instance);
+                }
+                return;
+            }
+            e.preventDefault();
+            if (instance.muted) {
+                instance.unmute();
+            } else {
+                instance.mute();
+            }
+        });
+        document.addEventListener('click', function(e) {
+            if (/^(A|INPUT|TEXTAREA|SELECT|BUTTON)$/.test(e.target.tagName)) return;
+            if (e.target.closest && e.target.closest('a')) return;
+            e.preventDefault();
+            if (instance.muted) {
+                instance.unmute();
+            } else {
+                instance.mute();
+            }
+        });
     });
 }
 
