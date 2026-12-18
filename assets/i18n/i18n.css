@@ -1,0 +1,26 @@
+/* Language selector (all pages) and per-language text settings. Apps pages supply the colour
+   variables; the home page has none, so the fallbacks below are for its dark video background. */
+html.i18n-pending body { visibility: hidden; }
+
+.lang-switch { position: relative; flex: none; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+.lang-floating { position: fixed; top: 0.8rem; right: 0.9rem; z-index: 100; }
+
+.lang-toggle { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.35rem 0.45rem; border: 1px solid var(--rule, rgba(255,255,255,0.3)); border-radius: 6px; background: var(--well, rgba(0,0,0,0.55)); color: var(--muted, #fff); cursor: pointer; line-height: 1; }
+.lang-switch img { display: block; width: 22px; height: 15px; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px rgba(127,127,127,0.45); }
+.lang-caret { width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 4px solid currentColor; }
+
+.lang-menu { position: absolute; right: 0; top: calc(100% + 6px); min-width: 10rem; padding: 0.3rem; border: 1px solid var(--rule, rgba(255,255,255,0.3)); border-radius: 8px; background: var(--well, #1b1b1f); box-shadow: 0 8px 24px rgba(0,0,0,0.3); z-index: 200; }
+.lang-menu[hidden] { display: none; }
+.lang-menu button { display: flex; align-items: center; gap: 0.6rem; width: 100%; padding: 0.45rem 0.6rem; border: 0; border-radius: 5px; background: none; color: var(--text, #fff); font-family: inherit; font-size: 0.9rem; line-height: 1.2; text-align: left; white-space: nowrap; cursor: pointer; }
+.lang-menu button:hover, .lang-menu button[aria-checked="true"] { background: rgba(127,127,127,0.22); }
+
+/* Korean breaks lines between words; CJK headings use the sans font instead of a serif fallback. */
+html:lang(ko) body { word-break: keep-all; overflow-wrap: anywhere; }
+html:lang(ko) .page :is(h1, h2, h3, .app-name),
+html:lang(ja) .page :is(h1, h2, h3, .app-name),
+html:lang(zh) .page :is(h1, h2, h3, .app-name) { font-family: var(--sans); }
+
+@media (max-width: 640px) {
+    .site-nav { flex-wrap: wrap; row-gap: 0.5rem; }
+    .site-nav .nav-links { flex-wrap: wrap; gap: 0.75rem; }
+}

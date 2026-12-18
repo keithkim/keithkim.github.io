@@ -261,7 +261,12 @@ $(window).load(function() {
             animTL.call(headingComplete, []);
         }
 
-        if($paragraph.length) {
+        // Japanese and Chinese have few spaces, so splitting into words breaks their lines badly:
+        // fade the paragraph in as a whole instead.
+        var cjk = /^(ja|zh)/.test(document.documentElement.lang);
+        if($paragraph.length && cjk) {
+            animTL.fromTo($paragraph, 1.2, { opacity: 0 }, { opacity: 1, ease: Linear.easeNone });
+        } else if($paragraph.length) {
             paraSplit = new SplitText($paragraph, {
                 type: "words,chars",
                 wordsClass: "gpu-hack s-word sven-word-++",

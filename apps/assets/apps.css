@@ -1,0 +1,279 @@
+/* Shared styles for keithkim.com/apps/ and its sub pages.
+   Plain layout: a paper-toned page, serif headings, rules instead of boxes.
+   Theme: follows the system setting unless the visitor picks Light or Dark. */
+
+:root {
+    --bg: #ffffff;
+    --text: #1d2228;
+    --muted: #5f6772;
+    --rule: #d9dde3;
+    --accent: #1f5f8b;
+    --well: #f2f4f7;
+    --serif: Georgia, 'Iowan Old Style', 'Palatino Linotype', Palatino, serif;
+    --sans: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+    --mono: Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace;
+    color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --bg: #221a0f;
+        --text: #d3af86;
+        --muted: #b09470;
+        --rule: #5a4424;
+        --accent: #a9bd63;
+        --well: #43301a;
+        color-scheme: dark;
+    }
+}
+
+:root[data-theme="dark"] {
+    --bg: #221a0f;
+    --text: #d3af86;
+    --muted: #b09470;
+    --rule: #5a4424;
+    --accent: #a9bd63;
+    --well: #43301a;
+    color-scheme: dark;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.62 var(--sans);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+
+/* ---------- Top bar ---------- */
+.site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.6rem 1rem;
+    padding: 0.9rem 1.5rem;
+    border-bottom: 1px solid var(--rule);
+    font-size: 0.92rem;
+}
+.site-nav .brand { font-family: var(--sans); font-size: inherit; color: var(--text); }
+.site-nav .brand a { color: inherit; text-decoration: none; }
+.site-nav .brand a:hover { color: var(--accent); }
+.site-nav .sep { color: var(--muted); margin: 0 0.3rem; }
+.site-nav .current { color: var(--muted); }
+.nav-links { display: flex; align-items: center; gap: 1.1rem; }
+.nav-links a { color: var(--muted); text-decoration: none; }
+.nav-links a:hover { color: var(--text); }
+
+/* Theme icons */
+.theme-switch { display: inline-flex; gap: 0.1rem; margin-left: 0.2rem; }
+.theme-switch button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: none;
+    border: 0;
+    border-radius: 4px;
+    color: var(--muted);
+    cursor: pointer;
+}
+.theme-switch button:hover { color: var(--text); }
+.theme-switch button[aria-pressed="true"] { color: var(--accent); background: var(--well); }
+.theme-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.theme-switch svg { width: 16px; height: 16px; display: block; }
+
+/* ---------- Page column ---------- */
+.page {
+    flex: 1;
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2.6rem 1.5rem 2rem;
+}
+
+h1 { font-family: var(--serif); font-weight: 400; font-size: 2.4rem; line-height: 1.15; letter-spacing: -0.01em; margin-bottom: 0.4rem; }
+h2 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 1.4rem;
+    margin: 2.4rem 0 0.8rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid var(--rule);
+}
+h3 { font-size: 1rem; font-weight: 600; margin: 1.2rem 0 0.2rem; }
+
+p { margin: 0 0 1rem; }
+.lede { color: var(--muted); font-size: 1.1rem; margin-bottom: 0.9rem; }
+.meta { color: var(--muted); font-size: 0.92rem; display: flex; flex-wrap: wrap; gap: 0.2rem 1.1rem; margin-bottom: 0.4rem; }
+ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+li { margin: 0.3rem 0; }
+.note { color: var(--muted); font-size: 0.92rem; }
+
+/* Warnings: a left rule in the accent colour, not a box */
+.warning {
+    border-left: 3px solid var(--accent);
+    padding: 0.2rem 0 0.2rem 0.9rem;
+    margin: 1.2rem 0 0.4rem;
+}
+.warning-line { font-size: 0.92rem; color: var(--muted); margin: 0.2rem 0 1rem; }
+
+/* Header details on app sub pages: small button-like chips (apply to every level-2 page) */
+.meta.chips { gap: 0.5rem; margin: 0.2rem 0 0.4rem; }
+.meta.chips > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.1rem;
+    padding: 0.28rem 0.75rem;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: var(--well);
+    color: var(--text);
+    font-size: 0.86rem;
+    line-height: 1.3;
+}
+
+/* Platform icon: a mask so it takes the text colour in both themes */
+.platform-icon {
+    display: inline-block;
+    flex: none;
+    width: 1.05em;
+    height: 1.05em;
+    vertical-align: -0.16em;
+    margin-right: 0.3em;
+    background-color: currentColor;
+    -webkit-mask: var(--icon) no-repeat center / contain;
+            mask: var(--icon) no-repeat center / contain;
+}
+
+/* ---------- Apps listing: horizontal rows ---------- */
+.app-list { border-top: 1px solid var(--rule); margin-top: 1.6rem; }
+.app-row {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--rule);
+    color: var(--text);
+    text-decoration: none;
+}
+.app-row:last-child { border-bottom: 0; }
+.app-row:hover .app-name { color: var(--accent); }
+.app-thumb {
+    width: 220px;
+    flex: 0 0 220px;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top center;
+    border: 1px solid var(--rule);
+    background: var(--well);
+}
+.app-info { flex: 1; min-width: 0; }
+.app-name { font-family: var(--serif); font-weight: 400; font-size: 1.4rem; margin: 0 0 0.3rem; padding: 0; border: 0; display: flex; align-items: center; gap: 0.5rem; }
+.app-icon { width: 1.25rem; height: 1.25rem; }
+.app-desc { margin: 0 0 0.6rem; }
+.app-more { font-size: 0.92rem; color: var(--accent); }
+
+/* ---------- Sub pages ---------- */
+figure { margin: 1.4rem 0 1.6rem; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 0.45rem; }
+
+/* Screenshots two to a row (sub pages) */
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; align-items: start; margin: 1.2rem 0 1.6rem; }
+.shots figure { margin: 0; }
+.shots figure img { max-height: 420px; width: auto; max-width: 100%; margin: 0 auto; object-fit: contain; }
+.shots figcaption { text-align: center; }
+@media (max-width: 600px) { .shots { grid-template-columns: 1fr; } }
+
+.video-slot {
+    border: 1px dashed var(--rule);
+    padding: 2.2rem 1rem;
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 1rem;
+}
+
+table { width: 100%; border-collapse: collapse; font-size: 0.95rem; margin: 0.4rem 0 1rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.55rem 1rem 0.55rem 0; border-bottom: 1px solid var(--rule); }
+th { font-weight: 600; }
+
+pre {
+    font: 0.88rem/1.55 var(--mono);
+    background: var(--well);
+    padding: 0.9rem 1rem;
+    overflow-x: auto;
+    margin: 0.4rem 0 1.2rem;
+    color: var(--text);
+}
+code { font-family: var(--mono); font-size: 0.9em; }
+p code, li code { background: var(--well); padding: 0.05rem 0.3rem; }
+.kw { color: var(--accent); }
+.fn { color: var(--text); font-weight: 600; }
+.str { color: #5e7d3a; }
+.cm { color: var(--muted); }
+.num { color: #9a6a1f; }
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .str { color: #a7c77f; }
+    :root:not([data-theme="light"]) .num { color: #e3b56a; }
+}
+:root[data-theme="dark"] .str { color: #a7c77f; }
+:root[data-theme="dark"] .num { color: #e3b56a; }
+
+/* Microsoft Store download link on app sub pages */
+.store-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0.2rem 0 1.2rem;
+    padding: 0.55rem 1.1rem;
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+.store-button:hover { background: var(--well); color: var(--accent); text-decoration: none; }
+
+/* Icon next to the page title */
+h1 .app-icon { width: 1.6rem; height: 1.6rem; vertical-align: -0.2rem; margin-right: 0.6rem; }
+
+/* ---------- Footer ---------- */
+.site-footer {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 1.4rem 1.5rem 2rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+.site-footer p { margin: 0 0 0.2rem; }
+.site-footer-center { text-align: center; }
+
+@media (max-width: 600px) {
+    h1 { font-size: 2rem; }
+    .app-row { flex-direction: column; gap: 1rem; }
+    .app-thumb { width: 100%; flex: none; }
+    .site-nav { padding: 0.8rem 1rem; }
+    .page { padding: 2rem 1rem 1.5rem; }
+}
+
+/* Full-size screenshot panel (see apps.js) */
+figure img { cursor: zoom-in; }
+.lightbox { position: fixed; inset: 0; z-index: 1000; display: none; background: rgba(0, 0, 0, 0.85); }
+.lightbox.open { display: block; }
+.lightbox-scroll { position: absolute; inset: 0; overflow: auto; padding: 3.2rem 1rem 1rem; }
+.lightbox-scroll img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100vh - 4.2rem); margin: 0 auto; border: 0; background: #fff; }
+.lightbox-close { position: fixed; top: 0.4rem; right: 0.8rem; z-index: 1; background: none; border: 0; color: #fff; font: 2.2rem/1 system-ui, sans-serif; cursor: pointer; padding: 0.2rem 0.6rem; }
+.lightbox-close:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+

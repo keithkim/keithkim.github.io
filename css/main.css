@@ -186,7 +186,8 @@ ul li {
 }
 
 li a {
-    color: #A3A3A3;
+    color: #FFFFFF;
+    text-shadow: 0 0 0.35em rgba(0, 0, 0, 0.85), 0 0 0.12em rgba(0, 0, 0, 0.6);
     -webkit-transition: color 0.5s;
     -moz-transition: color 0.5s;
     -ms-transition: color 0.5s;
@@ -212,7 +213,7 @@ li a:after {
 }
 
 li a:hover {
-    color: #FFF;
+    color: #DDC225;
 }
 
 li a:hover:after {

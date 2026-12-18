@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-T3XW45JLF0"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-T3XW45JLF0');
+	</script>
+	<script>
+	(function(){try{var v=localStorage.getItem('apps-theme');if(v==='light'||v==='dark')document.documentElement.setAttribute('data-theme',v);}catch(e){}})();
+	</script>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Little Timer: a free timer and alarm app for Windows. Each alarm can use its own sound, output device and spoken message.">
+	<title>Little Timer | Keith Kim</title>
+	<link rel="icon" href="/favicon.ico">
+	<link rel="stylesheet" href="/apps/assets/apps.css">
+	<link rel="stylesheet" href="/apps/assets/transitions.css">
+	<script src="/apps/assets/transitions.js"></script>
+	<link rel="stylesheet" href="/assets/i18n/i18n.css">
+	<script src="/assets/i18n/translations.js"></script>
+	<script src="/assets/i18n/i18n.js"></script>
+</head>
+<body>
+
+	<nav class="site-nav">
+		<span class="brand"><a href="/">Keith Kim</a><span class="sep">&middot;</span><a href="/apps/">Apps</a><span class="sep">&middot;</span><span class="current">Little Timer</span></span>
+		<div class="nav-links">
+			<a href="/">Home</a>
+			<a href="/apps/">Apps</a>
+			<a href="https://blog.keithkim.com" target="_blank" rel="noopener">Blog</a>
+			<a href="https://github.com/keithkim" target="_blank" rel="noopener">GitHub</a>
+			<div class="theme-switch" role="group" aria-label="Theme">
+				<button type="button" data-mode="system" aria-pressed="true" title="System theme" aria-label="System theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></button>
+				<button type="button" data-mode="light" aria-pressed="false" title="Light theme" aria-label="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+				<button type="button" data-mode="dark" aria-pressed="false" title="Dark theme" aria-label="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+			</div>
+		</div>
+	</nav>
+
+	<main class="page">
+		<h1><img class="app-icon" src="/apps/little-timer/images/logo.png" alt="" aria-hidden="true">Little Timer</h1>
+		<p class="lede">Timers and alarms for Windows. Each one can use its own speaker or headset, read its message aloud, and show a large banner when it goes off.</p>
+		<p>I built this because most apps of this kind are large and use a lot of memory. I wanted something quick and small. I use it to make sure I get up and stretch when I have been sitting too long, to focus on a task for a set amount of time, and to be reminded of things I might forget. It helps with time management.</p>
+		<div class="meta chips">
+			<span><span class="platform-icon" style="--icon:url(/apps/assets/icons/windows.svg)" aria-hidden="true"></span>Windows</span>
+			<span>Free</span>
+			<span>No account or internet needed</span>
+		</div>
+
+		<a class="store-button" href="https://apps.microsoft.com/detail/9nr5f2js2rqk" target="_blank" rel="noopener">Get it from Microsoft Store &rarr;</a>
+
+		<h2>Screenshots</h2>
+		<div class="shots">		<figure>
+			<img src="/apps/little-timer/images/screenshot-1.png" alt="Little Timer main window" width="868" height="825">
+			<figcaption>The timers list. Each timer shows its name, message, countdown, and Pause, Reset and Edit buttons.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/little-timer/images/screenshot-2.png" alt="Little Timer alert banner" width="1395" height="865">
+			<figcaption>An alert banner with the message, and Snooze or Dismiss.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/little-timer/images/screenshot-3.png" alt="Little Timer edit timer window" width="1219" height="1078">
+			<figcaption>Editing one timer: name, duration, message, banner size, sound, output device, spoken message and repeat.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/little-timer/images/screenshot-4.png" alt="Little Timer settings window" width="1219" height="1019">
+			<figcaption>Settings: tray behavior, start with Windows, default sound and output device, alert length and snooze time.</figcaption>
+		</figure>
+		</div>
+
+		<h2>Timers and alarms</h2>
+		<ul>
+			<li>Timers up to 99 hours, 59 minutes and 59 seconds. Pause, resume and reset any timer.</li>
+			<li>Alarms at a set time: once, every day, on weekdays, or on the days you pick.</li>
+			<li>Up to 50 timers and 50 alarms.</li>
+			<li>Snooze an alert for a set number of minutes, or dismiss it.</li>
+		</ul>
+
+		<h2>Sound, voice and output</h2>
+		<ul>
+			<li>Each timer or alarm can use a different output device, such as speakers, a headset or a monitor's speakers. It can also follow the default device set in Settings.</li>
+			<li>Choose a Windows sound, your own audio file (WAV, MP3, WMA, M4A, AAC or FLAC), or no sound.</li>
+			<li>Windows voices can read the message aloud through the device you chose for that item, and repeat it every few seconds until you snooze or dismiss it.</li>
+			<li>Show the message as a large or extra-large banner, with a Bell, Clock or Pulse animation, or your own GIF.</li>
+		</ul>
+
+		<h2>Tray and startup</h2>
+		<ul>
+			<li>Closing the window can keep it in the system tray, where timers and alarms keep running.</li>
+			<li>Start with Windows is optional. You turn it on in Windows' Startup apps settings, which you can open from the app's Settings window.</li>
+			<li>Follows the Windows light or dark app setting.</li>
+		</ul>
+
+		<h2>Good to know</h2>
+		<ul>
+			<li>It is a small native program that uses about 31 MB of memory.</li>
+			<li>No account, no sign-in, no internet connection, no analytics.</li>
+			<li>Timers, messages and settings are stored only on your PC.</li>
+		</ul>
+
+		<h2>Requirements</h2>
+		<ul>
+			<li>Windows 10 or 11</li>
+		</ul>
+
+		<p class="note" style="margin-top:2rem">Appearance follows your system setting. Use the icons at the top to choose Light or Dark.</p>
+	</main>
+
+	<footer class="site-footer">
+		<p>Little Timer, by Keith Kim, 2026</p>
+	</footer>
+
+	<script src="/apps/assets/apps.js"></script>
+</body>
+</html>

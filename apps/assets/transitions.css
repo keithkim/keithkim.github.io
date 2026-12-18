@@ -1,0 +1,22 @@
+/* Slide transitions between keithkim.com pages (cross-document view transitions).
+   Forward (clicking into an app): the new page comes in from the right.
+   Back (returning to Home or Apps): the new page comes in from the left.
+   Browsers without support switch pages without animation. */
+
+@view-transition { navigation: auto; }
+
+::view-transition-old(root) { animation: 350ms ease both slide-out-left; }
+::view-transition-new(root) { animation: 350ms ease both slide-in-right; }
+
+:root:active-view-transition-type(back)::view-transition-old(root) { animation-name: slide-out-right; }
+:root:active-view-transition-type(back)::view-transition-new(root) { animation-name: slide-in-left; }
+
+@keyframes slide-out-left  { to   { transform: translateX(-30%); opacity: 0; } }
+@keyframes slide-in-right  { from { transform: translateX(100%); } }
+@keyframes slide-out-right { to   { transform: translateX(30%); opacity: 0; } }
+@keyframes slide-in-left   { from { transform: translateX(-100%); } }
+
+@media (prefers-reduced-motion: reduce) {
+    ::view-transition-old(root),
+    ::view-transition-new(root) { animation: none; }
+}

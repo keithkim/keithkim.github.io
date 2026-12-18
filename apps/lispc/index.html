@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-T3XW45JLF0"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-T3XW45JLF0');
+	</script>
+	<script>
+	(function(){try{var v=localStorage.getItem('apps-theme');if(v==='light'||v==='dark')document.documentElement.setAttribute('data-theme',v);}catch(e){}})();
+	</script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="lispc: a free ahead-of-time compiler for ANSI Common Lisp that writes static Linux x86-64 programs.">
+	<title>lispc | Keith Kim</title>
+	<link rel="icon" href="/favicon.ico">
+	<link rel="stylesheet" href="/apps/assets/apps.css">
+	<link rel="stylesheet" href="/apps/assets/transitions.css">
+	<script src="/apps/assets/transitions.js"></script>
+	<link rel="stylesheet" href="/assets/i18n/i18n.css">
+	<script src="/assets/i18n/translations.js"></script>
+	<script src="/assets/i18n/i18n.js"></script>
+</head>
+<body>
+
+	<nav class="site-nav">
+		<span class="brand"><a href="/">Keith Kim</a><span class="sep">&middot;</span><a href="/apps/">Apps</a><span class="sep">&middot;</span><span class="current">lispc</span></span>
+		<div class="nav-links">
+			<a href="/">Home</a>
+			<a href="/apps/">Apps</a>
+			<a href="https://blog.keithkim.com" target="_blank" rel="noopener">Blog</a>
+			<a href="https://github.com/keithkim" target="_blank" rel="noopener">GitHub</a>
+			<div class="theme-switch" role="group" aria-label="Theme">
+				<button type="button" data-mode="system" aria-pressed="true" title="System theme" aria-label="System theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></button>
+				<button type="button" data-mode="light" aria-pressed="false" title="Light theme" aria-label="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+				<button type="button" data-mode="dark" aria-pressed="false" title="Dark theme" aria-label="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+			</div>
+		</div>
+	</nav>
+
+	<main class="page">
+		<h1>lispc</h1>
+		<p class="lede">An ahead-of-time compiler for ANSI Common Lisp. It writes statically linked Linux x86-64 programs directly, with no assembler, linker or C runtime involved.</p>
+		<div class="meta chips">
+			<span><span class="platform-icon" style="--icon:url(/apps/assets/icons/linux.svg)" aria-hidden="true"></span>Linux x86-64</span>
+			<span>GPL v3</span>
+			<span>Free</span>
+		</div>
+		<p><a class="store-button" href="https://github.com/keithkim/lispc" target="_blank" rel="noopener">Source code on GitHub →</a></p>
+
+		<h2>Features</h2>
+		<ul>
+			<li>A broad subset of ANSI Common Lisp: <code>defun</code>, <code>defmacro</code>, CLOS, conditions and restarts, <code>loop</code>, <code>format</code>, hash tables, structures and sequences.</li>
+			<li>Generates x86-64 machine code directly. No C compilation and no interpreter.</li>
+			<li>The output is a single static ELF file with no libc and no shared libraries.</li>
+			<li>Virtual threads (<code>thread-spawn</code>, <code>thread-yield</code>, <code>vt-sleep-ms</code>) on an epoll scheduler.</li>
+			<li>TCP sockets, DNS and HTTP through Linux system calls.</li>
+			<li>Raw terminal mode, ANSI escape sequences and UTF-8 output.</li>
+		</ul>
+
+		<h2>How it works</h2>
+		<p>Source goes through a single pass: lexer, parser, macro expander, x86-64 code generator, then the ELF writer, which wraps the code in an ELF64 header.</p>
+		<ul>
+			<li>The compiler is about 26,000 lines of Go.</li>
+			<li>The standard library is about 7,600 lines of Lisp, embedded in the compiler.</li>
+		</ul>
+
+		<h2>Requirements</h2>
+		<ul>
+			<li>To build: Go 1.21 or newer, on Linux x86-64</li>
+			<li>To run the output: Linux x86-64. Nothing else is needed.</li>
+		</ul>
+
+		<h2>Quick start</h2>
+<pre><span class="cm"># Build the compiler</span>
+git clone https://github.com/keithkim/lispc.git
+cd lispc
+go build -o bin/lispc ./cmd/lispc
+
+<span class="cm"># Write a program</span>
+cat &gt; hello.lisp &lt;&lt;'EOF'
+(<span class="kw">defun</span> <span class="fn">greet</span> (name)
+  (<span class="fn">format</span> t <span class="str">"Hello, ~a!~%"</span> name))
+
+(<span class="fn">greet</span> <span class="str">"World"</span>)
+EOF
+
+<span class="cm"># Compile, then run</span>
+./bin/lispc hello.lisp -o hello
+./hello
+<span class="cm"># =&gt; Hello, World!</span></pre>
+
+		<h2>Example</h2>
+		<p>A TCP echo server with virtual threads, compiled to one static binary:</p>
+<pre>(<span class="kw">defun</span> <span class="fn">handle-client</span> (fd)
+  (<span class="kw">let</span> ((buf (<span class="fn">make-string</span> <span class="num">1024</span>)))
+    (<span class="kw">loop</span>
+      (<span class="kw">let</span> ((n (<span class="fn">vt-recv</span> fd buf <span class="num">1024</span> <span class="num">0</span>)))
+        (<span class="kw">when</span> (&lt;= n <span class="num">0</span>) (<span class="kw">return</span>))
+        (<span class="fn">vt-send</span> fd buf n <span class="num">0</span>))))
+  (<span class="fn">syscall-close</span> fd))
+
+(<span class="kw">defun</span> <span class="fn">main</span> ()
+  (<span class="kw">let</span> ((sock (<span class="fn">tcp-listen</span> <span class="str">"0.0.0.0"</span> <span class="num">8080</span>)))
+    (<span class="fn">format</span> t <span class="str">"Listening on :8080~%"</span>)
+    (<span class="kw">loop</span>
+      (<span class="kw">let</span> ((client (<span class="fn">vt-accept</span> sock)))
+        (<span class="fn">thread-spawn</span>
+          (<span class="kw">lambda</span> () (<span class="fn">handle-client</span> client)))))))</pre>
+
+		<h2>Example programs</h2>
+		<ul>
+			<li>Chess: console chess with a Unicode board, a negamax AI and ANSI colors.</li>
+			<li>Yunnori: the Korean board game, with animated Yut sticks in the terminal.</li>
+			<li>Web server: an HTTP server that handles requests with virtual threads.</li>
+			<li>Browser: a terminal web browser with TLS, HTML parsing and page navigation.</li>
+		</ul>
+
+		<p class="note" style="margin-top:2rem">Appearance follows your system setting. Use the icons at the top to choose Light or Dark.</p>
+	</main>
+
+	<footer class="site-footer">
+		<p>lispc, by Keith Kim, 2026</p>
+	</footer>
+
+	<script src="/apps/assets/apps.js"></script>
+</body>
+</html>

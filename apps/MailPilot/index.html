@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-T3XW45JLF0"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-T3XW45JLF0');
+	</script>
+	<script>
+	(function(){try{var v=localStorage.getItem('apps-theme');if(v==='light'||v==='dark')document.documentElement.setAttribute('data-theme',v);}catch(e){}})();
+	</script>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="MailPilot: free writing help for classic Outlook for Windows, using, by default, an AI server you run yourself.">
+	<title>MailPilot | Keith Kim</title>
+	<link rel="icon" href="/favicon.ico">
+	<link rel="stylesheet" href="/apps/assets/apps.css">
+	<link rel="stylesheet" href="/apps/assets/transitions.css">
+	<script src="/apps/assets/transitions.js"></script>
+	<link rel="stylesheet" href="/assets/i18n/i18n.css">
+	<script src="/assets/i18n/translations.js"></script>
+	<script src="/assets/i18n/i18n.js"></script>
+</head>
+<body>
+
+	<nav class="site-nav">
+		<span class="brand"><a href="/">Keith Kim</a><span class="sep">&middot;</span><a href="/apps/">Apps</a><span class="sep">&middot;</span><span class="current">MailPilot</span></span>
+		<div class="nav-links">
+			<a href="/">Home</a>
+			<a href="/apps/">Apps</a>
+			<a href="https://blog.keithkim.com" target="_blank" rel="noopener">Blog</a>
+			<a href="https://github.com/keithkim" target="_blank" rel="noopener">GitHub</a>
+			<div class="theme-switch" role="group" aria-label="Theme">
+				<button type="button" data-mode="system" aria-pressed="true" title="System theme" aria-label="System theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></button>
+				<button type="button" data-mode="light" aria-pressed="false" title="Light theme" aria-label="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+				<button type="button" data-mode="dark" aria-pressed="false" title="Dark theme" aria-label="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+			</div>
+		</div>
+	</nav>
+
+	<main class="page">
+		<h1>MailPilot</h1>
+		<p class="lede">Writing help for classic Outlook for Windows. It works on the text you select, and by default it uses an AI server that you run yourself.</p>
+		<p class="warning"><strong>Windows may show a warning when you run the installer.</strong> The installer is not code-signed, so Windows may say "Windows protected your PC" or ask for a security scan. If it does, click <em>More info</em>, then <em>Run anyway</em>. I have not yet tested this with a downloaded copy.</p>
+		<p>I built this to write email more quickly without sounding too casual. I also wanted short summaries of long messages, so I don't have to read the full text every time. While I was at it, I added translation, without a remote service, for people who need it.</p>
+		<div class="meta chips">
+			<span><span class="platform-icon" style="--icon:url(/apps/assets/icons/windows.svg)" aria-hidden="true"></span>Windows</span>
+			<span>Outlook add-in</span>
+			<span>Version 1.0.3</span>
+			<span>Free</span>
+		</div>
+		<p><a class="store-button" href="https://github.com/keithkim/releases/releases/tag/mailpilot/v1.0.3" target="_blank" rel="noopener">Download MailPilot 1.0.3 for Windows →</a></p>
+
+		<h2>Demo</h2>
+		<figure>
+			<video controls preload="metadata" playsinline poster="video/poster.jpg" width="1024" height="768" style="max-width:100%;height:auto" aria-label="MailPilot demo: selecting a draft, Rewrite, Changes and Replace">
+				<source src="video/mailpilot-compose-demo.mp4" type="video/mp4">
+				Your browser cannot play this video. <a href="video/mailpilot-compose-demo.mp4">Download it (MP4)</a>.
+			</video>
+			<figcaption>About 38 seconds, no sound. It shows selecting a draft, choosing Rewrite, opening Changes and clicking Replace.</figcaption>
+		</figure>
+
+		<h2>Screenshots</h2>
+		<div class="shots">
+			<figure>
+				<img src="images/new/mailpilot-main-window-summary.png" alt="Outlook main window with a message selected and the MailPilot pane showing a summary" width="1024" height="768">
+				<figcaption>Summarize a received message in the main window. The pane keeps the summary beside the message.</figcaption>
+			</figure>
+			<figure>
+				<img src="images/new/mailpilot-compose-selected.png" alt="New email with the draft text selected and the MailPilot pane open on Rewrite" width="1024" height="768">
+				<figcaption>Select the text you want to change, then choose an action.</figcaption>
+			</figure>
+			<figure>
+				<img src="images/new/mailpilot-compose-rewrite.png" alt="MailPilot rewrite result in the pane" width="1024" height="768">
+				<figcaption>Review the rewrite. Nothing changes in the email until you click Replace.</figcaption>
+			</figure>
+			<figure>
+				<img src="images/new/mailpilot-compose-changes.png" alt="Changes view with removed words struck through and added words underlined" width="1024" height="768">
+				<figcaption>See exactly what changed before you replace the text.</figcaption>
+			</figure>
+			<figure>
+				<img src="images/new/mailpilot-compose-replaced.png" alt="Draft after Replace" width="1024" height="768">
+				<figcaption>Replace changes only the text you selected. Ctrl+Z undoes it.</figcaption>
+			</figure>
+		</div>
+
+		<h2>What it does</h2>
+		<ul>
+			<li>Rewrites the selected text: makes it shorter, fixes grammar or changes the tone.</li>
+			<li>Translates the selected text, or a received message.</li>
+			<li>Summarizes a message.</li>
+			<li>Drafts a reply that you edit before you send it.</li>
+			<li>Replace changes only the selected text. Ctrl+Z undoes it.</li>
+			<li>Never sends email.</li>
+		</ul>
+
+		<h2>Outlook version compatibility</h2>
+		<table>
+			<thead>
+				<tr><th>Outlook</th><th>Status</th></tr>
+			</thead>
+			<tbody>
+				<tr><td>Microsoft 365 Apps, classic, 64-bit, Windows 11</td><td>Tested</td></tr>
+				<tr><td>Outlook 2024, 2021, 2019 or 2016, classic, 64-bit</td><td>Expected to work, not tested</td></tr>
+				<tr><td>Outlook classic, 32-bit</td><td>Expected to work, not tested</td></tr>
+			</tbody>
+		</table>
+		<p class="warning"><strong>32-bit Outlook is not tested.</strong> I do not have a 32-bit copy of Outlook to test with, so MailPilot has not been run on it.</p>
+		<p class="warning-line">Company-managed PCs: IT policy may block add-ins that are not approved centrally.</p>
+		<p class="note">Not sure which Outlook you have? In Outlook, choose File, Office Account, About Outlook. The first line says 32-bit or 64-bit.</p>
+
+		<h2>Requirements</h2>
+		<ul>
+			<li>Windows 10 or 11</li>
+			<li>Microsoft .NET Framework 4.8 (included in current Windows)</li>
+			<li>An AI server with a chat model. I recommend <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a> with the <code>qwen3-4b-instruct-2507</code> model.</li>
+			<li>No administrator rights needed to install</li>
+		</ul>
+
+		<h2>Privacy</h2>
+		<ul>
+			<li>Your text goes only to the AI server you choose.</li>
+			<li>You can choose to use OpenAI's hosted service instead. MailPilot warns you before any text is sent.</li>
+			<li>No accounts, no analytics, no automatic updates.</li>
+		</ul>
+
+		<p class="note" style="margin-top:2rem">Appearance follows your system setting. Use the icons at the top to choose Light or Dark.</p>
+	</main>
+
+	<footer class="site-footer">
+		<p>MailPilot for Outlook, by Keith Kim, 2026</p>
+	</footer>
+
+	<script src="/apps/assets/apps.js"></script>
+</body>
+</html>
