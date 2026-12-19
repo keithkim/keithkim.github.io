@@ -414,8 +414,8 @@ window.I18N = {
     ["Windows 시작 시 실행은 선택 사항입니다(기본값: 꺼짐).", "可选随 Windows 启动（默认关闭）。", "Windows との同時起動は任意です（既定はオフ）。", "Inicio con Windows opcional (desactivado de forma predeterminada)."],
   "Follows the Windows light or dark app setting. Remembers the window position, size, layout and zoom.":
     ["Windows의 밝은/어두운 앱 설정을 따릅니다. 창 위치, 크기, 레이아웃, 확대 비율을 기억합니다.", "跟随 Windows 应用的浅色/深色设置。记住窗口位置、大小、布局和缩放比例。", "Windows のアプリのライト/ダーク設定に合わせます。ウィンドウの位置、サイズ、レイアウト、拡大率を記憶します。", "Sigue el ajuste claro u oscuro de Windows. Recuerda la posición, el tamaño, el diseño y el zoom de la ventana."],
-  "A single native Windows program of about 700 KB. No installer and no background service.":
-    ["약 700KB의 단일 네이티브 Windows 프로그램입니다. 설치 프로그램과 백그라운드 서비스가 없습니다.", "约 700 KB 的原生 Windows 单一程序。无安装程序，无后台服务。", "約 700 KB の単体ネイティブ Windows プログラムです。インストーラーも常駐サービスもありません。", "Un único programa nativo de Windows de unos 700 KB. Sin instalador ni servicio en segundo plano."],
+  "A single native Windows program of about 700 KB, with no background service.":
+    ["약 700KB의 단일 네이티브 Windows 프로그램입니다. 백그라운드 서비스가 없습니다.", "约 700 KB 的原生 Windows 单一程序。无后台服务。", "約 700 KB の単体ネイティブ Windows プログラムです。常駐サービスはありません。", "Un único programa nativo de Windows de unos 700 KB. Sin servicio en segundo plano."],
   "Needs an internet connection to get new forecasts. It works offline with the last forecast it saved, and says when that data is old.":
     ["새 예보를 받으려면 인터넷 연결이 필요합니다. 오프라인에서는 마지막으로 저장한 예보를 사용하며, 데이터가 오래되면 알려 줍니다.", "获取新预报需要联网。离线时使用最后保存的预报，并在数据过时时提示。", "新しい予報の取得にはインターネット接続が必要です。オフラインでは最後に保存した予報を使い、データが古い場合はその旨を表示します。", "Necesita Internet para obtener nuevas previsiones. Sin conexión funciona con la última guardada e indica cuándo los datos están desactualizados."],
   "The forecast comes from Open-Meteo. The app sends only the coordinates of your saved locations and the text you type when you search for a city.":
