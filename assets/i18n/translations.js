@@ -436,6 +436,158 @@ window.I18N = {
     ["Little Weather | Keith Kim", "Little Weather | Keith Kim", "Little Weather | Keith Kim", "Little Weather | Keith Kim"],
   "Little Weather: a small free weather window for Windows showing current conditions, the hourly forecast and the days ahead.":
     ["Little Weather: 현재 날씨, 시간별 예보, 며칠간의 예보를 보여 주는 Windows용 무료 소형 날씨 창.", "Little Weather：免费的小型 Windows 天气窗口，显示当前天气、逐小时预报和未来几天预报。", "Little Weather：現在の天気、1 時間ごとの予報、数日先の予報を表示する Windows 用の無料の小さな天気ウィンドウ。", "Little Weather: una pequeña ventana del tiempo gratuita para Windows con las condiciones actuales, la previsión por horas y la de los próximos días."],
+  "28 small offline games for short breaks, from Janggi, Chess and Go to Solitaire, Sudoku and a little city builder, plus an EPUB and PDF book reader.":
+    ["장기, 체스, 바둑부터 솔리테어, 스도쿠, 작은 도시 건설 게임까지, 짧은 휴식에 즐기는 오프라인 게임 28가지와 EPUB·PDF 책 읽기 기능을 담았습니다.", "28 款适合短暂休息的离线小游戏，从韩国象棋、国际象棋和围棋，到纸牌接龙、数独和小型城市建设，另附 EPUB 和 PDF 阅读器。", "チャンギ、チェス、囲碁からソリティア、ナンプレ、小さな街づくりまで、短い休憩に遊べる 28 種類のオフラインゲームと、EPUB・PDF のブックリーダーを収録しています。", "28 juegos pequeños sin conexión para descansos cortos, desde Janggi, ajedrez y Go hasta solitario, sudoku y un pequeño constructor de ciudades, además de un lector de libros EPUB y PDF."],
+  "It is made for short waits: a few minutes while a build runs, a download finishes or a long job works in the background. Pick a game, play a round, and go back to work. Every game remembers where you were.":
+    ["빌드가 돌아가거나, 다운로드가 끝나기를 기다리거나, 긴 작업이 백그라운드에서 진행되는 몇 분을 위해 만들었습니다. 게임을 골라 한 판 하고 다시 일로 돌아가면 됩니다. 모든 게임은 하던 곳을 기억합니다.", "它专为短暂的等待而做：编译运行、下载即将完成，或耗时任务在后台执行的那几分钟。选一个游戏，玩一局，再回去工作。每个游戏都会记住您的进度。", "ビルドの実行中、ダウンロードの完了待ち、時間のかかる処理がバックグラウンドで動いている数分間のために作りました。ゲームを選んで 1 回遊び、仕事に戻れます。どのゲームも続きを覚えています。", "Está pensado para esperas cortas: unos minutos mientras se compila un programa, termina una descarga o un trabajo largo avanza en segundo plano. Elige un juego, juega una partida y vuelve al trabajo. Cada juego recuerda dónde lo dejaste."],
+  "No ads, no purchases, no account":
+    ["광고, 앱 내 구매, 계정 없음", "无广告、无内购、无需账户", "広告・アプリ内購入・アカウントなし", "Sin anuncios, compras ni cuenta"],
+  "Little Games game list":
+    ["Little Games 게임 목록", "Little Games 游戏列表", "Little Games のゲーム一覧", "Lista de juegos de Little Games"],
+  "The game list. Games are grouped by type, and you can mark favourites.":
+    ["게임 목록. 종류별로 묶여 있으며 즐겨찾기를 표시할 수 있습니다.", "游戏列表。游戏按类型分组，可以标记收藏。", "ゲーム一覧。種類ごとに分かれていて、お気に入りを付けられます。", "La lista de juegos. Están agrupados por tipo y puedes marcar favoritos."],
+  "Janggi in Little Games":
+    ["Little Games의 장기", "Little Games 中的韩国象棋", "Little Games のチャンギ", "Janggi en Little Games"],
+  "Janggi, Korean chess, against the computer.":
+    ["컴퓨터와 두는 장기.", "与电脑对弈韩国象棋（장기）。", "コンピューターと対戦するチャンギ（韓国の将棋）。", "Janggi, el ajedrez coreano, contra el ordenador."],
+  "Solitaire in Little Games":
+    ["Little Games의 솔리테어", "Little Games 中的纸牌接龙", "Little Games のソリティア", "Solitario en Little Games"],
+  "Solitaire, with hints and undo.":
+    ["힌트와 되돌리기가 있는 솔리테어.", "纸牌接龙，带提示和撤销。", "ヒントと元に戻す機能が付いたソリティア。", "Solitario, con pistas y opción de deshacer."],
+  "City Builder in Little Games":
+    ["Little Games의 도시 건설", "Little Games 中的城市建设", "Little Games のシティビルダー", "City Builder en Little Games"],
+  "City Builder: lay roads, zone land and watch the town grow.":
+    ["도시 건설: 도로를 놓고 구역을 지정하며 도시가 자라는 모습을 봅니다.", "城市建设：铺设道路、划分区域，看着城镇成长。", "シティビルダー：道路を敷き、区画を決めて、街の成長を見守ります。", "City Builder: traza carreteras, asigna zonas y mira crecer la ciudad."],
+  "The games":
+    ["게임", "游戏", "ゲーム", "Los juegos"],
+  "Board games against the computer: Janggi (Korean chess), Xiangqi (Chinese chess), Chess, Checkers, Go, Gomoku, Reversi, Infection, Backgammon and Yutnori.":
+    ["컴퓨터와 겨루는 보드 게임: 장기, 중국 장기, 체스, 체커, 바둑, 오목, 리버시, 감염, 백개먼, 윷놀이.", "与电脑对战的棋类游戏：韩国象棋（장기）、中国象棋、国际象棋、美式跳棋、围棋、五子棋、黑白棋、感染棋、西洋双陆棋和尤茨游戏（윷놀이）。", "コンピューターと対戦するボードゲーム：チャンギ、シャンチー、チェス、チェッカー、囲碁、五目並べ、リバーシ、インフェクション、バックギャモン、ユンノリ。", "Juegos de mesa contra el ordenador: Janggi (ajedrez coreano), Xiangqi (ajedrez chino), Chess (ajedrez), Checkers (damas), Go, Gomoku, Reversi, Infection, Backgammon y Yutnori."],
+  "Card game: Solitaire, turning one or three cards.":
+    ["카드 게임: 솔리테어(한 장 또는 세 장씩 넘기기).", "纸牌游戏：纸牌接龙，每次翻一张或三张。", "カードゲーム：ソリティア（1 枚めくりまたは 3 枚めくり）。", "Juego de cartas: Solitaire (solitario), sacando una o tres cartas."],
+  "Puzzles: Sudoku, Crossword, Word Search, Crate Push, Block Slide, Pipe Flow, Match Swap and Mine Field.":
+    ["퍼즐: 스도쿠, 십자말풀이, 낱말 찾기, 상자 밀기, 블록 슬라이드, 파이프 연결, 매치 스왑, 지뢰밭.", "益智游戏：数独、英语填字、英语单词搜索、推箱子、滑块消除、接水管、配对交换和扫雷场。", "パズル：ナンプレ、英語クロスワード、英語ワードサーチ、箱押しパズル、ブロックスライド、パイプフロー、マッチスワップ、マインフィールド。", "Puzles: Sudoku, Crossword (crucigrama), Word Search (sopa de letras), Crate Push, Block Slide, Pipe Flow, Match Swap y Mine Field."],
+  "Arcade: Jungle Stack, 3D Block Pit, Jelly Drop, Snake, Office Apocalypse, Alien Raid and Missile Defense.":
+    ["아케이드: 정글 쌓기, 3D 블록 구덩이, 젤리 드롭, 스네이크, 오피스 아포칼립스, 외계인 습격, 미사일 방어.", "街机游戏：丛林堆叠、3D方块深坑、果冻下落、贪吃蛇、办公室末日、外星突袭和导弹防御。", "アーケード：ジャングルスタック、3Dブロックピット、ゼリードロップ、スネーク、オフィス・アポカリプス、エイリアンレイド、ミサイル防衛。", "Arcade: Jungle Stack, 3D Block Pit, Jelly Drop, Snake, Office Apocalypse, Alien Raid y Missile Defense."],
+  "Strategy and simulation: Tower Defense, with 30 waves on three maps, and City Builder.":
+    ["전략·시뮬레이션: 세 가지 맵에서 30번의 공격을 막는 타워 디펜스, 그리고 도시 건설.", "策略与模拟：塔防（三张地图，30 波敌人）和城市建设。", "戦略・シミュレーション：3 つのマップで 30 ウェーブを防ぐタワーディフェンスと、シティビルダー。", "Estrategia y simulación: Tower Defense, con 30 oleadas en tres mapas, y City Builder."],
+  "Made for short breaks":
+    ["짧은 휴식에 맞게", "专为短暂休息设计", "短い休憩のために", "Pensado para descansos cortos"],
+  "Leave a game at any moment. It is saved and offered again next time. Arcade games come back paused.":
+    ["언제든 게임을 나가도 됩니다. 저장해 두었다가 다음에 이어서 할 수 있습니다. 아케이드 게임은 일시 정지 상태로 돌아옵니다.", "随时可以离开游戏。进度会保存，下次可继续。街机游戏恢复时处于暂停状态。", "いつでもゲームを中断できます。自動で保存され、次回は続きから遊べます。アーケードゲームは一時停止の状態で再開します。", "Deja un juego en cualquier momento. Se guarda y podrás continuarlo la próxima vez. Los juegos arcade vuelven en pausa."],
+  "Most games have several difficulty levels.":
+    ["대부분의 게임에 여러 난이도가 있습니다.", "大多数游戏有多个难度级别。", "ほとんどのゲームで複数の難易度を選べます。", "La mayoría de los juegos tienen varios niveles de dificultad."],
+  "Keyboard and mouse both work.":
+    ["키보드와 마우스를 모두 사용할 수 있습니다.", "键盘和鼠标均可操作。", "キーボードでもマウスでも操作できます。", "Funciona con teclado y con ratón."],
+  "Light and dark themes.":
+    ["밝은 테마와 어두운 테마.", "浅色和深色主题。", "ライトテーマとダークテーマ。", "Temas claro y oscuro."],
+  "Book reader":
+    ["책 읽기", "阅读器", "ブックリーダー", "Lector de libros"],
+  "Reads DRM-free EPUB and PDF books, with bookmarks and a bookshelf that shows what you have read.":
+    ["DRM이 없는 EPUB와 PDF 책을 읽을 수 있으며, 책갈피와 읽은 내용을 보여 주는 책장이 있습니다.", "可阅读无 DRM 的 EPUB 和 PDF 图书，带书签，以及显示阅读情况的书架。", "DRM のない EPUB と PDF の本を読めます。しおりと、読んだ本がわかる本棚付きです。", "Lee libros EPUB y PDF sin DRM, con marcadores y una estantería que muestra lo que has leído."],
+  "Downloads free books from Project Gutenberg and the Internet Archive.":
+    ["Project Gutenberg와 Internet Archive에서 무료 책을 내려받습니다.", "可从 Project Gutenberg 和 Internet Archive 下载免费图书。", "Project Gutenberg と Internet Archive から無料の本をダウンロードできます。", "Descarga libros gratuitos de Project Gutenberg y de Internet Archive."],
+  "The games work offline. The app uses the internet only on the book download page, to search for and fetch the books you choose.":
+    ["게임은 오프라인에서 작동합니다. 책 다운로드 페이지에서 책을 검색하고 선택한 책을 받을 때만 인터넷을 사용합니다.", "游戏可离线运行。只有在图书下载页面搜索和获取您选择的图书时才会使用网络。", "ゲームはオフラインで動作します。インターネットを使うのは、本のダウンロードページで本を検索し、選んだ本を取得するときだけです。", "Los juegos funcionan sin conexión. La aplicación solo usa Internet en la página de descarga de libros, para buscar y obtener los que elijas."],
+  "It collects no data. Saved games and settings stay on your PC.":
+    ["데이터를 수집하지 않습니다. 저장된 게임과 설정은 PC에만 남습니다.", "不收集任何数据。游戏存档和设置只保留在您的电脑上。", "データは収集しません。セーブデータと設定はお使いの PC にだけ残ります。", "No recopila datos. Las partidas guardadas y los ajustes se quedan en tu PC."],
+  "The app is in English, Korean, Simplified Chinese, Japanese, Russian, French and German.":
+    ["앱은 영어, 한국어, 중국어(간체), 일본어, 러시아어, 프랑스어, 독일어를 지원합니다.", "应用支持英语、韩语、简体中文、日语、俄语、法语和德语。", "アプリは英語、韓国語、簡体字中国語、日本語、ロシア語、フランス語、ドイツ語に対応しています。", "La aplicación está en inglés, coreano, chino simplificado, japonés, ruso, francés y alemán; no está en español."],
+  "Crossword and Word Search are in Korean when the app is in Korean, and in English in every other language.":
+    ["십자말풀이와 낱말 찾기는 앱이 한국어일 때는 한국어로, 다른 언어일 때는 영어로 나옵니다.", "填字和单词搜索在应用为韩语时使用韩语，其他语言下均使用英语。", "クロスワードとワードサーチは、アプリが韓国語のときは韓国語、それ以外の言語では英語になります。", "Crossword y Word Search están en coreano cuando la aplicación está en coreano, y en inglés en los demás idiomas."],
+  "About 150 MB of memory on the game list, in my testing.":
+    ["제가 시험했을 때 게임 목록 화면에서 약 150MB의 메모리를 사용했습니다.", "在我的测试中，停留在游戏列表时约占用 150 MB 内存。", "私の計測では、ゲーム一覧の表示中のメモリ使用量は約 150 MB です。", "En mis pruebas usa unos 150 MB de memoria en la lista de juegos."],
+  "Windows 10 version 1809 or later, or Windows 11, 64-bit (x64)":
+    ["Windows 10 버전 1809 이상 또는 Windows 11, 64비트(x64)", "Windows 10 版本 1809 或更高版本，或 Windows 11，64 位（x64）", "Windows 10 バージョン 1809 以降、または Windows 11、64 ビット（x64）", "Windows 10 versión 1809 o posterior, o Windows 11, de 64 bits (x64)"],
+  "Tested on Windows 11. I have not tested it on Windows 10.":
+    ["Windows 11에서 시험했습니다. Windows 10에서는 시험하지 않았습니다.", "已在 Windows 11 上测试，尚未在 Windows 10 上测试。", "Windows 11 で確認済みです。Windows 10 では確認していません。", "Probado en Windows 11. No lo he probado en Windows 10."],
+  "Little Games, by Keith Kim, 2026":
+    ["Little Games, Keith Kim 제작, 2026", "Little Games，Keith Kim 开发，2026", "Little Games、Keith Kim 制作、2026", "Little Games, de Keith Kim, 2026"],
+  "Little Games | Keith Kim":
+    ["Little Games | Keith Kim", "Little Games | Keith Kim", "Little Games | Keith Kim", "Little Games | Keith Kim"],
+  "Little Games: 28 free offline games for Windows, plus an EPUB and PDF book reader.":
+    ["Little Games: Windows용 무료 오프라인 게임 28가지와 EPUB·PDF 책 읽기.", "Little Games：28 款免费的 Windows 离线游戏，另附 EPUB 和 PDF 阅读器。", "Little Games：Windows 用の無料オフラインゲーム 28 種類と、EPUB・PDF のブックリーダー。", "Little Games: 28 juegos gratuitos sin conexión para Windows, además de un lector de libros EPUB y PDF."],
+  "Shows how much of your Claude, Codex, Cursor, Antigravity and Grok usage limits you have used, for all your accounts in one window.":
+    ["Claude, Codex, Cursor, Antigravity, Grok의 사용 한도를 얼마나 썼는지 모든 계정에 대해 한 창에서 보여 줍니다.", "在一个窗口中显示您所有账户的 Claude、Codex、Cursor、Antigravity 和 Grok 用量限额已使用多少。", "Claude、Codex、Cursor、Antigravity、Grok の利用上限をどれだけ使ったかを、すべてのアカウントについて 1 つのウィンドウで表示します。", "Muestra cuánto has usado de tus límites de Claude, Codex, Cursor, Antigravity y Grok, con todas tus cuentas en una sola ventana."],
+  "It also shows the time left until each limit resets, and estimates where each limit will be by then if you keep the current pace. You can look around first with built-in sample data.":
+    ["각 한도가 초기화될 때까지 남은 시간도 보여 주고, 지금 속도로 계속 쓰면 그때 얼마나 될지 예상합니다. 먼저 내장된 샘플 데이터로 둘러볼 수 있습니다.", "它还显示每项限额距离重置的剩余时间，并估算按当前速度到重置时会用掉多少。您可以先用内置的示例数据试试看。", "各上限がリセットされるまでの残り時間と、今のペースで使い続けた場合のリセット時の見込みも表示します。まずは内蔵のサンプルデータで試せます。", "También muestra el tiempo que falta para que se restablezca cada límite y estima dónde estará entonces si mantienes el ritmo actual. Puedes explorarla primero con los datos de ejemplo incluidos."],
+  "No ads, no analytics":
+    ["광고, 분석 수집 없음", "无广告、无数据分析", "広告・解析なし", "Sin anuncios ni analíticas"],
+  "Little Token Meter in the dark theme with a chart for each account":
+    ["계정마다 차트가 있는 어두운 테마의 Little Token Meter", "深色主题下的 Little Token Meter，每个账户各有一张图表", "アカウントごとのグラフを表示したダークテーマの Little Token Meter", "Little Token Meter con tema oscuro y un gráfico por cuenta"],
+  "Every account's limits, reset times and usage history in one window. All pictures show sample data.":
+    ["모든 계정의 한도, 초기화 시각, 사용 기록을 한 창에 표시합니다. 모든 그림은 샘플 데이터입니다.", "在一个窗口中显示每个账户的限额、重置时间和使用历史。所有图片均为示例数据。", "全アカウントの上限、リセット時刻、使用履歴を 1 つのウィンドウに表示。画像はすべてサンプルデータです。", "Los límites, las horas de restablecimiento y el historial de cada cuenta en una ventana. Todas las imágenes usan datos de ejemplo."],
+  "Little Token Meter with charts grouped by limit":
+    ["한도별로 차트를 묶은 Little Token Meter", "按限额分组显示图表的 Little Token Meter", "上限ごとにグラフをまとめた Little Token Meter", "Little Token Meter con los gráficos agrupados por límite"],
+  "Charts grouped by limit: 5-hour, 7-day and monthly.":
+    ["한도별로 묶은 차트: 5시간, 7일, 월간.", "按限额分组的图表：5 小时、7 天和每月。", "上限ごとにまとめたグラフ：5 時間、7 日、月間。", "Gráficos agrupados por límite: 5 horas, 7 días y mensual."],
+  "Little Token Meter in the light theme":
+    ["밝은 테마의 Little Token Meter", "浅色主题下的 Little Token Meter", "ライトテーマの Little Token Meter", "Little Token Meter con tema claro"],
+  "The light theme.":
+    ["밝은 테마.", "浅色主题。", "ライトテーマ。", "El tema claro."],
+  "Little Token Meter settings window":
+    ["Little Token Meter 설정 창", "Little Token Meter 设置窗口", "Little Token Meter の設定ウィンドウ", "Ventana de ajustes de Little Token Meter"],
+  "Settings: theme, charts, tray and file locations.":
+    ["설정: 테마, 차트, 트레이, 파일 위치.", "设置：主题、图表、托盘和文件位置。", "設定：テーマ、グラフ、トレイ、ファイルの場所。", "Ajustes: tema, gráficos, bandeja y ubicación de los archivos."],
+  "What it shows":
+    ["표시 내용", "显示内容", "表示される内容", "Qué muestra"],
+  "5-hour and 7-day usage for each Claude and Codex account.":
+    ["각 Claude, Codex 계정의 5시간 및 7일 사용량.", "每个 Claude 和 Codex 账户的 5 小时和 7 天用量。", "Claude と Codex の各アカウントの 5 時間と 7 日間の使用量。", "Uso de 5 horas y de 7 días de cada cuenta de Claude y Codex."],
+  "Monthly Auto and API usage for Cursor.":
+    ["Cursor의 월간 Auto 및 API 사용량.", "Cursor 每月的 Auto 和 API 用量。", "Cursor の月間 Auto 使用量と API 使用量。", "Uso mensual de Auto y API en Cursor."],
+  "Weekly usage for Google Antigravity, and its 5-hour limit if your plan has one.":
+    ["Google Antigravity의 주간 사용량과, 요금제에 있는 경우 5시간 한도.", "Google Antigravity 的每周用量；如果您的套餐有 5 小时限额，也会显示。", "Google Antigravity の週間使用量と、プランにある場合は 5 時間の上限。", "Uso semanal de Google Antigravity y su límite de 5 horas, si tu plan lo tiene."],
+  "Plan usage for Grok, as one total.":
+    ["Grok 요금제 사용량(합계 하나로 표시).", "Grok 套餐用量，以一个总数显示。", "Grok のプラン使用量（合計を 1 つの値で表示）。", "Uso del plan de Grok, como un único total."],
+  "Charts of past usage and upcoming resets, by account or by limit.":
+    ["지난 사용량과 다가오는 초기화를 계정별 또는 한도별로 보여 주는 차트.", "过去用量和即将到来的重置的图表，可按账户或按限额显示。", "過去の使用量と今後のリセットを示すグラフ（アカウント別または上限別）。", "Gráficos del uso anterior y de los próximos restablecimientos, por cuenta o por límite."],
+  "Using it":
+    ["사용 방법", "使用方式", "使い方", "Cómo se usa"],
+  "Checks each service at the interval you choose, from 1 to 60 minutes, or immediately when you click Check.":
+    ["서비스마다 1~60분 중 선택한 간격으로 확인하며, Check를 클릭하면 바로 확인합니다.", "按您为每项服务选择的间隔（1 到 60 分钟）检查，点击 Check 可立即检查。", "サービスごとに 1～60 分から選んだ間隔で確認します。Check をクリックするとすぐに確認します。", "Consulta cada servicio con el intervalo que elijas, de 1 a 60 minutos, o al momento si haces clic en Check."],
+  "Stays in the system tray. Hover over the icon to see every account's usage.":
+    ["시스템 트레이에 남아 있습니다. 아이콘에 마우스를 올리면 모든 계정의 사용량이 표시됩니다.", "驻留在系统托盘。将鼠标悬停在图标上可查看每个账户的用量。", "システムトレイに常駐します。アイコンにマウスを重ねると、全アカウントの使用量が表示されます。", "Permanece en la bandeja del sistema. Pasa el cursor sobre el icono para ver el uso de todas las cuentas."],
+  "Turn each service on or off, choose which accounts to show, and drag the services into the order you want.":
+    ["서비스를 켜거나 끄고, 표시할 계정을 고르고, 서비스를 끌어서 원하는 순서로 바꿀 수 있습니다.", "可开启或关闭各项服务，选择要显示的账户，并拖动服务调整顺序。", "サービスごとにオン/オフを切り替え、表示するアカウントを選び、ドラッグで順序を変えられます。", "Activa o desactiva cada servicio, elige qué cuentas mostrar y arrastra los servicios para ordenarlos."],
+  "Follows the Windows theme, or stays light or dark. Starting with Windows is optional.":
+    ["Windows 테마를 따르거나 밝은 테마 또는 어두운 테마로 고정합니다. Windows 시작 시 실행은 선택 사항입니다.", "可跟随 Windows 主题，或固定为浅色或深色。随 Windows 启动是可选项。", "Windows のテーマに合わせるか、ライトまたはダークに固定できます。Windows との同時起動は任意です。", "Sigue el tema de Windows o se queda en claro u oscuro. El inicio con Windows es opcional."],
+  "What you need":
+    ["필요한 것", "所需工具", "必要なもの", "Qué necesitas"],
+  "An account with the service, and its tool below, installed and signed in on your PC. You only need the ones for the services you use.":
+    ["해당 서비스의 계정과, PC에 설치하고 로그인한 아래 도구가 필요합니다. 사용하는 서비스의 도구만 있으면 됩니다.", "需要相应服务的账户，以及在您的电脑上安装并登录的下列工具。只需安装您所用服务对应的工具。", "サービスのアカウントと、PC にインストールしてサインイン済みの下記ツールが必要です。使うサービスのものだけで構いません。", "Una cuenta en el servicio y su herramienta de la lista, instalada y con la sesión iniciada en tu PC. Solo necesitas las de los servicios que uses."],
+  "claude-swap, for Claude accounts":
+    ["{0}: Claude 계정용", "{0}：用于 Claude 账户", "{0}：Claude アカウント用", "{0}, para cuentas de Claude"],
+  "Codex CLI, for Codex accounts":
+    ["{0}: Codex 계정용", "{0}：用于 Codex 账户", "{0}：Codex アカウント用", "{0}, para cuentas de Codex"],
+  "cursor-usage, for Cursor":
+    ["{0}: Cursor용", "{0}：用于 Cursor", "{0}：Cursor 用", "{0}, para Cursor"],
+  "Antigravity CLI, for Google Antigravity":
+    ["{0}: Google Antigravity용", "{0}：用于 Google Antigravity", "{0}：Google Antigravity 用", "{0}, para Google Antigravity"],
+  "Grok CLI, for Grok":
+    ["{0}: Grok용", "{0}：用于 Grok", "{0}：Grok 用", "{0}, para Grok"],
+  "Cursor usage is read by cursor-usage from an unofficial Cursor API, which may change. It needs a session token that you copy from your browser. Check that Cursor's terms are acceptable to you before turning it on.":
+    ["Cursor 사용량은 cursor-usage가 비공식 Cursor API에서 읽으며, 이 API는 바뀔 수 있습니다. 브라우저에서 복사한 세션 토큰이 필요합니다. 켜기 전에 Cursor 약관에 문제가 없는지 확인하십시오.", "Cursor 用量由 cursor-usage 通过非官方的 Cursor API 读取，该 API 可能会变化。它需要您从浏览器复制会话令牌。开启之前，请确认您可以接受 Cursor 的条款。", "Cursor の使用量は、cursor-usage が非公式の Cursor API から読み取ります。この API は変更される可能性があります。ブラウザーからコピーしたセッショントークンが必要です。オンにする前に、Cursor の利用規約に問題がないかご確認ください。", "El uso de Cursor lo lee cursor-usage desde una API no oficial de Cursor, que puede cambiar. Necesita un token de sesión que copias del navegador. Antes de activarlo, comprueba que aceptas las condiciones de Cursor."],
+  "If you sign in to the Grok CLI with your Cursor account, the app can show your Cursor plan's total usage without a token.":
+    ["Cursor 계정으로 Grok CLI에 로그인하면 토큰 없이도 Cursor 요금제의 전체 사용량을 볼 수 있습니다.", "如果您用 Cursor 账户登录 Grok CLI，应用无需令牌即可显示 Cursor 套餐的总用量。", "Cursor アカウントで Grok CLI にサインインすると、トークンなしで Cursor プランの合計使用量を表示できます。", "Si inicias sesión en Grok CLI con tu cuenta de Cursor, la aplicación puede mostrar el uso total de tu plan de Cursor sin token."],
+  "The app is in English only.":
+    ["앱은 영어로만 제공됩니다.", "应用仅提供英文界面。", "アプリの表示は英語のみです。", "La aplicación solo está en inglés."],
+  "Little Token Meter is an independent app. It is not affiliated with or endorsed by Anthropic, OpenAI, Anysphere, Google or xAI. Claude, Codex, Cursor, Antigravity and Grok are trademarks of their respective owners.":
+    ["Little Token Meter는 독립적으로 만든 앱입니다. Anthropic, OpenAI, Anysphere, Google, xAI와 제휴 관계가 없으며 이들의 보증을 받지 않았습니다. Claude, Codex, Cursor, Antigravity, Grok은 각 소유자의 상표입니다.", "Little Token Meter 是一款独立应用，与 Anthropic、OpenAI、Anysphere、Google 或 xAI 没有关联，也未获其认可。Claude、Codex、Cursor、Antigravity 和 Grok 是其各自所有者的商标。", "Little Token Meter は独立したアプリです。Anthropic、OpenAI、Anysphere、Google、xAI との提携関係はなく、各社の承認を受けたものでもありません。Claude、Codex、Cursor、Antigravity、Grok は各所有者の商標です。", "Little Token Meter es una aplicación independiente. No está afiliada a Anthropic, OpenAI, Anysphere, Google ni xAI, ni cuenta con su respaldo. Claude, Codex, Cursor, Antigravity y Grok son marcas de sus respectivos propietarios."],
+  "The app sends no data to me. It has no analytics and no server of its own.":
+    ["앱은 저에게 어떤 데이터도 보내지 않습니다. 분석 수집도, 자체 서버도 없습니다.", "应用不会向我发送任何数据，没有数据分析，也没有自己的服务器。", "アプリから私にデータが送られることはありません。解析も独自のサーバーもありません。", "La aplicación no me envía ningún dato. No tiene analíticas ni servidor propio."],
+  "The tools connect to Anthropic, OpenAI, Cursor, Google or xAI with your own sign-in, and those services' privacy policies apply.":
+    ["위 도구들은 사용자의 로그인으로 Anthropic, OpenAI, Cursor, Google, xAI에 연결하며, 해당 서비스의 개인정보 처리방침이 적용됩니다.", "这些工具使用您自己的登录信息连接 Anthropic、OpenAI、Cursor、Google 或 xAI，并适用这些服务的隐私政策。", "各ツールはご自身のサインインで Anthropic、OpenAI、Cursor、Google、xAI に接続し、各サービスのプライバシーポリシーが適用されます。", "Las herramientas se conectan a Anthropic, OpenAI, Cursor, Google o xAI con tu propia sesión, y se aplican las políticas de privacidad de esos servicios."],
+  "Settings and usage history, including the email addresses of your accounts, are stored on your PC.":
+    ["설정과 사용 기록(계정 이메일 주소 포함)은 PC에 저장됩니다.", "设置和使用历史（包括您账户的电子邮件地址）保存在您的电脑上。", "設定と使用履歴（アカウントのメールアドレスを含む）はお使いの PC に保存されます。", "Los ajustes y el historial de uso, incluidas las direcciones de correo de tus cuentas, se guardan en tu PC."],
+  "Windows 10 version 2004 or later, or Windows 11, 64-bit (x64)":
+    ["Windows 10 버전 2004 이상 또는 Windows 11, 64비트(x64)", "Windows 10 版本 2004 或更高版本，或 Windows 11，64 位（x64）", "Windows 10 バージョン 2004 以降、または Windows 11、64 ビット（x64）", "Windows 10 versión 2004 o posterior, o Windows 11, de 64 bits (x64)"],
+  "At least one of the tools listed above":
+    ["위 도구 중 하나 이상", "至少一种上述工具", "上記ツールのうち少なくとも 1 つ", "Al menos una de las herramientas indicadas arriba"],
+  "Little Token Meter, by Keith Kim, 2026":
+    ["Little Token Meter, Keith Kim 제작, 2026", "Little Token Meter，Keith Kim 开发，2026", "Little Token Meter、Keith Kim 制作、2026", "Little Token Meter, de Keith Kim, 2026"],
+  "Little Token Meter | Keith Kim":
+    ["Little Token Meter | Keith Kim", "Little Token Meter | Keith Kim", "Little Token Meter | Keith Kim", "Little Token Meter | Keith Kim"],
+  "Little Token Meter: a free Windows app that shows your Claude, Codex, Cursor, Antigravity and Grok usage limits in one window.":
+    ["Little Token Meter: Claude, Codex, Cursor, Antigravity, Grok의 사용 한도를 한 창에서 보여 주는 무료 Windows 앱.", "Little Token Meter：免费的 Windows 应用，在一个窗口中显示 Claude、Codex、Cursor、Antigravity 和 Grok 的用量限额。", "Little Token Meter：Claude、Codex、Cursor、Antigravity、Grok の利用上限を 1 つのウィンドウで表示する無料の Windows アプリ。", "Little Token Meter: una aplicación gratuita para Windows que muestra tus límites de uso de Claude, Codex, Cursor, Antigravity y Grok en una ventana."],
   "Close":
     ["닫기", "关闭", "閉じる", "Cerrar"],
   "Screenshot at full size":

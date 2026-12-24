@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-T3XW45JLF0"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-T3XW45JLF0');
+	</script>
+	<script>
+	(function(){try{var v=localStorage.getItem('apps-theme');if(v==='light'||v==='dark')document.documentElement.setAttribute('data-theme',v);}catch(e){}})();
+	</script>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Little Token Meter: a free Windows app that shows your Claude, Codex, Cursor, Antigravity and Grok usage limits in one window.">
+	<title>Little Token Meter | Keith Kim</title>
+	<link rel="icon" href="/favicon.ico">
+	<link rel="stylesheet" href="/apps/assets/apps.css">
+	<link rel="stylesheet" href="/apps/assets/transitions.css">
+	<script src="/apps/assets/transitions.js"></script>
+	<link rel="stylesheet" href="/assets/i18n/i18n.css">
+	<script src="/assets/i18n/translations.js"></script>
+	<script src="/assets/i18n/i18n.js"></script>
+</head>
+<body>
+
+	<nav class="site-nav">
+		<span class="brand"><a href="/">Keith Kim</a><span class="sep">&middot;</span><a href="/apps/">Apps</a><span class="sep">&middot;</span><span class="current">Little Token Meter</span></span>
+		<div class="nav-links">
+			<a href="/">Home</a>
+			<a href="/apps/">Apps</a>
+			<a href="https://blog.keithkim.com" target="_blank" rel="noopener">Blog</a>
+			<a href="https://github.com/keithkim" target="_blank" rel="noopener">GitHub</a>
+			<div class="theme-switch" role="group" aria-label="Theme">
+				<button type="button" data-mode="system" aria-pressed="true" title="System theme" aria-label="System theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></button>
+				<button type="button" data-mode="light" aria-pressed="false" title="Light theme" aria-label="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+				<button type="button" data-mode="dark" aria-pressed="false" title="Dark theme" aria-label="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+			</div>
+		</div>
+	</nav>
+
+	<main class="page">
+		<h1><img class="app-icon" src="/apps/little-token-meter/images/logo.png" alt="" aria-hidden="true">Little Token Meter</h1>
+		<p class="lede">Shows how much of your Claude, Codex, Cursor, Antigravity and Grok usage limits you have used, for all your accounts in one window.</p>
+		<p>It also shows the time left until each limit resets, and estimates where each limit will be by then if you keep the current pace. You can look around first with built-in sample data.</p>
+		<div class="meta chips">
+			<span><span class="platform-icon" style="--icon:url(/apps/assets/icons/windows.svg)" aria-hidden="true"></span>Windows</span>
+			<span>Free</span>
+			<span>No ads, no analytics</span>
+		</div>
+
+		<a class="store-button" href="https://apps.microsoft.com/detail/9mws8tj8b90r" target="_blank" rel="noopener">Get it from Microsoft Store &rarr;</a>
+
+		<h2>Screenshots</h2>
+		<div class="shots">
+		<figure>
+			<img src="/apps/little-token-meter/images/screenshot-1.png" alt="Little Token Meter in the dark theme with a chart for each account" width="2364" height="2106">
+			<figcaption>Every account's limits, reset times and usage history in one window. All pictures show sample data.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/little-token-meter/images/screenshot-2.png" alt="Little Token Meter with charts grouped by limit" width="2364" height="2106">
+			<figcaption>Charts grouped by limit: 5-hour, 7-day and monthly.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/little-token-meter/images/screenshot-3.png" alt="Little Token Meter in the light theme" width="2364" height="2106">
+			<figcaption>The light theme.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/little-token-meter/images/screenshot-4.png" alt="Little Token Meter settings window" width="2392" height="1250">
+			<figcaption>Settings: theme, charts, tray and file locations.</figcaption>
+		</figure>
+		</div>
+
+		<h2>What it shows</h2>
+		<ul>
+			<li>5-hour and 7-day usage for each Claude and Codex account.</li>
+			<li>Monthly Auto and API usage for Cursor.</li>
+			<li>Weekly usage for Google Antigravity, and its 5-hour limit if your plan has one.</li>
+			<li>Plan usage for Grok, as one total.</li>
+			<li>Charts of past usage and upcoming resets, by account or by limit.</li>
+		</ul>
+
+		<h2>Using it</h2>
+		<ul>
+			<li>Checks each service at the interval you choose, from 1 to 60 minutes, or immediately when you click Check.</li>
+			<li>Stays in the system tray. Hover over the icon to see every account's usage.</li>
+			<li>Turn each service on or off, choose which accounts to show, and drag the services into the order you want.</li>
+			<li>Follows the Windows theme, or stays light or dark. Starting with Windows is optional.</li>
+		</ul>
+
+		<h2>What you need</h2>
+		<ul>
+			<li>An account with the service, and its tool below, installed and signed in on your PC. You only need the ones for the services you use.</li>
+			<li><a href="https://github.com/realiti4/claude-swap" target="_blank" rel="noopener">claude-swap</a>, for Claude accounts</li>
+			<li><a href="https://github.com/openai/codex" target="_blank" rel="noopener">Codex CLI</a>, for Codex accounts</li>
+			<li><a href="https://github.com/joshunger/cursor-usage" target="_blank" rel="noopener">cursor-usage</a>, for Cursor</li>
+			<li><a href="https://antigravity.google/docs/install/?tab=cli" target="_blank" rel="noopener">Antigravity CLI</a>, for Google Antigravity</li>
+			<li><a href="https://docs.grok.com/build/overview#install" target="_blank" rel="noopener">Grok CLI</a>, for Grok</li>
+		</ul>
+
+		<h2>Good to know</h2>
+		<ul>
+			<li>Cursor usage is read by cursor-usage from an unofficial Cursor API, which may change. It needs a session token that you copy from your browser. Check that Cursor's terms are acceptable to you before turning it on.</li>
+			<li>If you sign in to the Grok CLI with your Cursor account, the app can show your Cursor plan's total usage without a token.</li>
+			<li>The app is in English only.</li>
+			<li>Little Token Meter is an independent app. It is not affiliated with or endorsed by Anthropic, OpenAI, Anysphere, Google or xAI. Claude, Codex, Cursor, Antigravity and Grok are trademarks of their respective owners.</li>
+		</ul>
+
+		<h2>Privacy</h2>
+		<ul>
+			<li>The app sends no data to me. It has no analytics and no server of its own.</li>
+			<li>The tools connect to Anthropic, OpenAI, Cursor, Google or xAI with your own sign-in, and those services' privacy policies apply.</li>
+			<li>Settings and usage history, including the email addresses of your accounts, are stored on your PC.</li>
+		</ul>
+
+		<h2>Requirements</h2>
+		<ul>
+			<li>Windows 10 version 2004 or later, or Windows 11, 64-bit (x64)</li>
+			<li>At least one of the tools listed above</li>
+		</ul>
+
+		<p class="note" style="margin-top:2rem">Appearance follows your system setting. Use the icons at the top to choose Light or Dark.</p>
+	</main>
+
+	<footer class="site-footer">
+		<p>Little Token Meter, by Keith Kim, 2026</p>
+	</footer>
+
+	<script src="/apps/assets/apps.js"></script>
+</body>
+</html>
