@@ -588,6 +588,70 @@ window.I18N = {
     ["Little Token Meter | Keith Kim", "Little Token Meter | Keith Kim", "Little Token Meter | Keith Kim", "Little Token Meter | Keith Kim"],
   "Little Token Meter: a free Windows app that shows your Claude, Codex, Cursor, Antigravity and Grok usage limits in one window.":
     ["Little Token Meter: Claude, Codex, Cursor, Antigravity, Grok의 사용 한도를 한 창에서 보여 주는 무료 Windows 앱.", "Little Token Meter：免费的 Windows 应用，在一个窗口中显示 Claude、Codex、Cursor、Antigravity 和 Grok 的用量限额。", "Little Token Meter：Claude、Codex、Cursor、Antigravity、Grok の利用上限を 1 つのウィンドウで表示する無料の Windows アプリ。", "Little Token Meter: una aplicación gratuita para Windows que muestra tus límites de uso de Claude, Codex, Cursor, Antigravity y Grok en una ventana."],
+  "A 3D driving and racing game that runs in the browser, on the real streets of Seoul, Manhattan, Paris and Los Angeles, or on a route between two addresses you choose.":
+    ["서울, 맨해튼, 파리, 로스앤젤레스의 실제 도로나 직접 고른 두 주소 사이의 경로를 달리는 브라우저용 3D 운전·레이싱 게임입니다.", "一款在浏览器中运行的 3D 驾驶与赛车游戏，可以行驶在首尔、曼哈顿、巴黎和洛杉矶的真实街道上，也可以行驶在您选择的两个地址之间的路线上。", "ブラウザで動く 3D のドライブ・レースゲームです。ソウル、マンハッタン、パリ、ロサンゼルスの実際の道路や、自分で選んだ 2 つの住所を結ぶルートを走れます。", "Un juego de conducción y carreras en 3D que funciona en el navegador, por las calles reales de Seúl, Manhattan, París y Los Ángeles, o por una ruta entre dos direcciones que tú elijas."],
+  "I made it to drive a route on screen and get familiar with the road before a real trip. The races and the arcade games came later. The streets come from map data; most details of the buildings are the computer's guess.":
+    ["실제로 길을 나서기 전에 화면에서 경로를 미리 달려 보며 길을 익히려고 만들었습니다. 레이스와 아케이드 게임은 나중에 더했습니다. 도로는 지도 데이터를 따르지만, 건물의 세부 모습은 대부분 컴퓨터가 추측한 것입니다.", "我做这个游戏，是为了在真正出行之前先在屏幕上开一遍路线，熟悉道路。赛车和街机模式是后来加上的。街道来自地图数据，建筑的细节大多由电脑推测。", "実際に出かける前に、画面上でルートを走って道に慣れるために作りました。レースとアーケードゲームは後から加えたものです。道路は地図データに基づきますが、建物の細部の多くはコンピューターの推測です。", "Lo hice para recorrer una ruta en pantalla y conocer el camino antes de un viaje real. Las carreras y los juegos arcade llegaron después. Las calles proceden de datos cartográficos; la mayoría de los detalles de los edificios son suposiciones del ordenador."],
+  "Web browser":
+    ["웹 브라우저", "网页浏览器", "ウェブブラウザ", "Navegador web"],
+  "No install, no account":
+    ["설치와 계정 불필요", "无需安装，无需账号", "インストール・アカウント不要", "Sin instalación ni cuenta"],
+  "Play Town Racer →":
+    ["Town Racer 플레이 →", "开始玩 Town Racer →", "Town Racer をプレイ →", "Jugar a Town Racer →"],
+  "Town Racer title screen":
+    ["Town Racer 시작 화면", "Town Racer 标题画面", "Town Racer のタイトル画面", "Pantalla de título de Town Racer"],
+  "The title screen.":
+    ["시작 화면입니다.", "标题画面。", "タイトル画面。", "La pantalla de título."],
+  "Choosing a city on the world map in Town Racer":
+    ["Town Racer의 세계 지도에서 도시 선택", "在 Town Racer 的世界地图上选择城市", "Town Racer の世界地図で都市を選ぶ画面", "Elección de ciudad en el mapamundi de Town Racer"],
+  "Four cities to choose from on the world map.":
+    ["세계 지도에서 네 도시 중 하나를 고릅니다.", "在世界地图上从四座城市中选择。", "世界地図で 4 つの都市から選びます。", "Cuatro ciudades para elegir en el mapamundi."],
+  "A red sports car on a Manhattan avenue in Town Racer":
+    ["Town Racer에서 맨해튼 대로에 있는 빨간 스포츠카", "Town Racer 中曼哈顿大道上的红色跑车", "Town Racer でマンハッタンの大通りにいる赤いスポーツカー", "Un deportivo rojo en una avenida de Manhattan en Town Racer"],
+  "Free drive in Manhattan.":
+    ["맨해튼에서 자유 주행.", "在曼哈顿自由驾驶。", "マンハッタンでのフリードライブ。", "Conducción libre en Manhattan."],
+  "A race in Paris in Town Racer":
+    ["Town Racer의 파리 레이스", "Town Racer 中的巴黎比赛", "Town Racer のパリでのレース", "Una carrera en París en Town Racer"],
+  "A race near the Champs-Élysées in Paris.":
+    ["파리 샹젤리제 부근의 레이스.", "巴黎香榭丽舍大街附近的比赛。", "パリ、シャンゼリゼ付近でのレース。", "Una carrera cerca de los Campos Elíseos de París."],
+  "Ways to play":
+    ["게임 모드", "玩法", "遊び方", "Modos de juego"],
+  "Your own route: enter two addresses in the same country, up to 200 miles apart by road, and drive between them with turn-by-turn directions.":
+    ["나만의 경로: 같은 나라 안에서 도로로 200마일(약 320km) 이내인 두 주소를 입력하고 길 안내를 따라 달립니다.", "自定义路线：输入同一国家内、公路距离不超过 200 英里（约 320 公里）的两个地址，按逐向导航行驶。", "自分のルート：同じ国の中で、道路距離 200 マイル（約 320 km）以内の 2 つの住所を入力し、道案内に従って走ります。", "Tu propia ruta: escribe dos direcciones del mismo país, a un máximo de 200 millas (unos 320 km) por carretera, y conduce entre ellas con indicaciones giro a giro."],
+  "Race: one lap of a city circuit against other people and computer drivers.":
+    ["레이스: 도시 서킷 한 바퀴를 다른 사람, 컴퓨터 운전자와 겨룹니다.", "比赛：在城市赛道上与其他玩家和电脑车手比拼一圈。", "レース：市街地コース 1 周を、ほかのプレイヤーやコンピューターと競います。", "Carrera: una vuelta a un circuito urbano contra otras personas y conductores del ordenador."],
+  "Compete: five minutes to collect the most money. Damage other cars and the police come after you.":
+    ["경쟁: 5분 동안 돈을 가장 많이 모으면 이깁니다. 다른 차를 공격하면 경찰이 쫓아옵니다.", "竞争：五分钟内收集最多的钱。攻击其他车辆会招来警察追捕。", "競争：5 分間で最も多くのお金を集めます。ほかの車を攻撃すると警察に追われます。", "Competir: cinco minutos para reunir la mayor cantidad de dinero. Si atacas a otros coches, la policía irá a por ti."],
+  "Machine war: missions against rogue drones, robots and tanks, together with the other players.":
+    ["기계 전쟁: 다른 플레이어와 함께 폭주한 드론, 로봇, 탱크에 맞서는 임무입니다.", "机器战争：与其他玩家一起对抗失控的无人机、机器人和坦克。", "マシン戦争：ほかのプレイヤーと協力し、暴走したドローン、ロボット、戦車と戦うミッションです。", "Guerra de máquinas: misiones contra drones, robots y tanques rebeldes, junto a los demás jugadores."],
+  "Free drive: go anywhere in the city.":
+    ["자유 주행: 도시 어디든 달립니다.", "自由驾驶：在城市里随意行驶。", "フリードライブ：街の中を自由に走ります。", "Conducción libre: ve a cualquier parte de la ciudad."],
+  "Cars and controls":
+    ["자동차와 조작", "车辆与操控", "車と操作", "Coches y controles"],
+  "Seven cars, each in seven colours.":
+    ["자동차 7종, 각각 7가지 색상.", "七款车，每款有七种颜色。", "7 種類の車。それぞれ 7 色から選べます。", "Siete coches, cada uno en siete colores."],
+  "Keyboard and mouse, gamepad or joystick.":
+    ["키보드와 마우스, 게임패드 또는 조이스틱.", "支持键盘和鼠标、手柄或摇杆。", "キーボードとマウス、ゲームパッド、ジョイスティックに対応。", "Teclado y ratón, mando o joystick."],
+  "Auto drive follows the road for you at the speed you set.":
+    ["자동 주행은 설정한 속도로 도로를 따라 달립니다.", "自动驾驶会按您设定的速度沿道路行驶。", "自動運転は、設定した速度で道路に沿って走ります。", "La conducción automática sigue la carretera a la velocidad que elijas."],
+  "Realistic or low-poly graphics.":
+    ["사실적인 그래픽 또는 로우폴리 그래픽.", "写实或低多边形画面。", "リアルまたはローポリのグラフィック。", "Gráficos realistas o low-poly."],
+  "There is no game server. When you play with others, the browsers connect directly, so another player could see your IP address. Turn off “Play with others” to play alone.":
+    ["게임 서버가 없습니다. 다른 사람과 플레이하면 브라우저끼리 직접 연결되므로 상대방이 내 IP 주소를 볼 수도 있습니다. 혼자 하려면 “Play with others”를 끄세요.", "没有游戏服务器。与他人一起玩时，浏览器之间直接连接，其他玩家可能看到您的 IP 地址。关闭“Play with others”即可单独游玩。", "ゲームサーバーはありません。ほかの人と遊ぶときはブラウザ同士が直接つながるため、相手にあなたの IP アドレスが見える可能性があります。1 人で遊ぶには「Play with others」をオフにしてください。", "No hay servidor de juego. Al jugar con otros, los navegadores se conectan directamente, así que otro jugador podría ver tu dirección IP. Desactiva «Play with others» para jugar solo."],
+  "Your own route uses public map services to find the addresses and build the road.":
+    ["나만의 경로는 공개 지도 서비스를 이용해 주소를 찾고 도로를 만듭니다.", "自定义路线使用公共地图服务来查找地址并生成道路。", "自分のルートでは、公開の地図サービスを使って住所を検索し、道路を作ります。", "Tu propia ruta usa servicios de mapas públicos para buscar las direcciones y construir la carretera."],
+  "The game is in English.":
+    ["게임은 영어로 제공됩니다.", "游戏界面为英文。", "ゲームは英語です。", "El juego está en inglés."],
+  "Map data © OpenStreetMap contributors and Overture Maps Foundation. The full credits are in the game.":
+    ["지도 데이터 © OpenStreetMap 기여자, Overture Maps Foundation. 전체 출처는 게임 안에서 볼 수 있습니다.", "地图数据 © OpenStreetMap 贡献者和 Overture Maps Foundation。完整的致谢名单见游戏内。", "地図データ © OpenStreetMap contributors、Overture Maps Foundation。クレジットの全文はゲーム内にあります。", "Datos cartográficos © colaboradores de OpenStreetMap y Overture Maps Foundation. Los créditos completos están en el juego."],
+  "A computer with a current web browser, JavaScript and 3D graphics (WebGL)":
+    ["최신 웹 브라우저, JavaScript, 3D 그래픽(WebGL)을 사용할 수 있는 컴퓨터", "一台装有新版网页浏览器、支持 JavaScript 和 3D 图形（WebGL）的电脑", "最新のウェブブラウザ、JavaScript、3D グラフィック（WebGL）が使えるパソコン", "Un ordenador con un navegador web actual, JavaScript y gráficos 3D (WebGL)"],
+  "Town Racer, by Keith Kim, 2026":
+    ["Town Racer, Keith Kim 제작, 2026", "Town Racer，Keith Kim 开发，2026", "Town Racer、Keith Kim 制作、2026", "Town Racer, de Keith Kim, 2026"],
+  "Town Racer | Keith Kim":
+    ["Town Racer | Keith Kim", "Town Racer | Keith Kim", "Town Racer | Keith Kim", "Town Racer | Keith Kim"],
+  "Town Racer: a free 3D driving and racing game in the browser, on real city streets.":
+    ["Town Racer: 실제 도시의 도로를 달리는 무료 브라우저 3D 운전·레이싱 게임.", "Town Racer：免费的浏览器 3D 驾驶与赛车游戏，行驶在真实的城市街道上。", "Town Racer：実在する都市の道路を走る、無料のブラウザ 3D ドライブ・レースゲーム。", "Town Racer: un juego gratuito de conducción y carreras en 3D en el navegador, por calles reales."],
   "Close":
     ["닫기", "关闭", "閉じる", "Cerrar"],
   "Screenshot at full size":
