@@ -670,6 +670,116 @@ window.I18N = {
     ["Town Racer | Keith Kim", "Town Racer | Keith Kim", "Town Racer | Keith Kim", "Town Racer | Keith Kim"],
   "Town Racer: a free 3D driving and racing game in the browser, on real city streets.":
     ["Town Racer: 실제 도시의 도로를 달리는 무료 브라우저 3D 운전·레이싱 게임.", "Town Racer：免费的浏览器 3D 驾驶与赛车游戏，行驶在真实的城市街道上。", "Town Racer：実在する都市の道路を走る、無料のブラウザ 3D ドライブ・レースゲーム。", "Town Racer: un juego gratuito de conducción y carreras en 3D en el navegador, por calles reales."],
+  "The New York City subway and buses on one live map in the browser, with late buses, service alerts and a trip planner.":
+    ["뉴욕 지하철과 버스를 브라우저의 실시간 지도 하나에서 볼 수 있습니다. 늦은 버스, 운행 알림, 길찾기도 제공합니다.", "在浏览器中用一张实时地图查看纽约地铁和公交车，并提供晚点公交、运营通知和行程规划。", "ニューヨークの地下鉄とバスを、ブラウザの 1 枚のライブマップで見られます。遅れているバス、運行情報、経路検索にも対応しています。", "El metro y los autobuses de Nueva York en un solo mapa en vivo en el navegador, con autobuses retrasados, avisos del servicio y un planificador de viajes."],
+  "The trains move along their lines as the MTA reports them. Click a train or a bus to see where it is going and whether something is wrong on its line, or let the app plan your trip.":
+    ["열차는 MTA(뉴욕 교통국)의 운행 정보에 따라 노선 위를 움직입니다. 열차나 버스를 클릭하면 행선지와 해당 노선의 문제 여부를 볼 수 있고, 앱으로 이동 경로를 계획할 수도 있습니다.", "列车按照 MTA（纽约大都会运输署）发布的信息沿线路移动。点击列车或公交车，可查看它开往哪里、所在线路是否有异常，也可以让应用为您规划行程。", "電車は MTA（ニューヨーク都市圏交通公社）の運行データに従って路線上を動きます。電車やバスをクリックすると、行き先やその路線の異常の有無がわかります。経路の検索もできます。", "Los trenes avanzan por sus líneas según los datos de la MTA (la autoridad de transporte de Nueva York). Haz clic en un tren o un autobús para ver adónde va y si hay algún problema en su línea, o deja que la aplicación planifique tu viaje."],
+  "Can be installed as an app":
+    ["앱으로 설치 가능", "可作为应用安装", "アプリとしてインストール可能", "Se puede instalar como aplicación"],
+  "No account":
+    ["계정 불필요", "无需账户", "アカウント不要", "Sin cuenta"],
+  "Open NYC Transit Live →":
+    ["NYC Transit Live 열기 →", "打开 NYC Transit Live →", "NYC Transit Live を開く →", "Abrir NYC Transit Live →"],
+  "NYC Transit Live: a five-minute tour":
+    ["NYC Transit Live: 5분 둘러보기", "NYC Transit Live：五分钟导览", "NYC Transit Live：5 分でわかる紹介", "NYC Transit Live: un recorrido de cinco minutos"],
+  "Live subway trains between Manhattan and Queens":
+    ["맨해튼과 퀸스 사이를 달리는 실시간 지하철 열차", "曼哈顿与皇后区之间的实时地铁列车", "マンハッタンとクイーンズの間を走る地下鉄のライブ表示", "Trenes del metro en vivo entre Manhattan y Queens"],
+  "The subway with its live trains.":
+    ["실시간 열차가 표시된 지하철 노선입니다.", "地铁线路与实时列车。", "地下鉄の路線と、現在走っている電車。", "El metro con sus trenes en vivo."],
+  "Buses in Midtown Manhattan, with the window of a bus on route M42":
+    ["맨해튼 미드타운의 버스들과 M42번 버스의 정보 창", "曼哈顿中城的公交车，以及 M42 路一辆公交车的信息窗口", "マンハッタンのミッドタウンを走るバスと、M42 系統のバスの情報ウィンドウ", "Autobuses en Midtown Manhattan, con la ventana de un autobús de la ruta M42"],
+  "Buses in Midtown. Every route has its own color.":
+    ["미드타운의 버스들. 노선마다 색이 다릅니다.", "中城的公交车。每条线路都有自己的颜色。", "ミッドタウンのバス。系統ごとに色が違います。", "Autobuses en Midtown. Cada ruta tiene su propio color."],
+  "The list of late buses in Brooklyn, and a dotted line from a bus to where it should be":
+    ["브루클린의 늦은 버스 목록과, 버스에서 원래 있어야 할 위치까지 이어진 점선", "布鲁克林晚点公交车列表，以及从一辆公交车连到其应在位置的虚线", "ブルックリンの遅れているバスの一覧と、バスから本来の位置まで伸びる点線", "La lista de autobuses retrasados en Brooklyn y una línea de puntos desde un autobús hasta donde debería estar"],
+  "Late buses in Brooklyn, and where one of them should be now.":
+    ["브루클린의 늦은 버스들과, 그중 한 대가 지금 있어야 할 위치입니다.", "布鲁克林的晚点公交车，以及其中一辆此刻应在的位置。", "ブルックリンの遅れているバスと、そのうちの 1 台が今いるはずの位置。", "Autobuses retrasados en Brooklyn y dónde debería estar ahora uno de ellos."],
+  "A planned trip from Bowling Green to Lexington Av/63 St on the map":
+    ["지도에 표시된 Bowling Green에서 Lexington Av/63 St까지의 이동 경로", "地图上从 Bowling Green 到 Lexington Av/63 St 的行程规划", "Bowling Green から Lexington Av/63 St までの経路を表示した地図", "Un viaje planificado de Bowling Green a Lexington Av/63 St en el mapa"],
+  "A trip by subway, bus, or both.":
+    ["지하철, 버스, 또는 둘 다 이용하는 이동 경로입니다.", "乘坐地铁、公交车或两者结合的行程。", "地下鉄、バス、または両方を使う経路。", "Un viaje en metro, en autobús o en ambos."],
+  "The list of service alerts, with the lines 2 and 5 highlighted on the map":
+    ["운행 알림 목록과, 지도에 강조 표시된 2호선과 5호선", "运营通知列表，地图上突出显示 2 号线和 5 号线", "運行情報の一覧と、地図上で強調表示された 2 系統と 5 系統", "La lista de avisos del servicio, con las líneas 2 y 5 resaltadas en el mapa"],
+  "A service alert lights up its lines.":
+    ["운행 알림을 선택하면 해당 노선이 강조 표시됩니다.", "选择一条运营通知，相关线路就会高亮显示。", "運行情報を選ぶと、対象の路線が強調表示されます。", "Un aviso del servicio ilumina sus líneas."],
+  "A bus stop on 42nd Street with the next bus and the routes that stop there":
+    ["42번가의 버스 정류장, 다음 버스와 그곳에 서는 노선들", "42 街的一个公交车站，显示下一班车和停靠线路", "42 丁目のバス停と、次のバス、停車する系統", "Una parada de autobús en la calle 42 con el próximo autobús y las rutas que paran allí"],
+  "The next buses at a stop.":
+    ["정류장에 곧 도착할 버스들입니다.", "某个车站即将到达的公交车。", "バス停に次に来るバス。", "Los próximos autobuses en una parada."],
+  "The live subway map in the dark theme with wheelchair symbols":
+    ["휠체어 기호가 표시된 어두운 테마의 실시간 지하철 지도", "深色主题下带有轮椅标志的实时地铁地图", "車いすマークを表示した、ダークテーマの地下鉄ライブマップ", "El mapa del metro en vivo en el tema oscuro, con símbolos de silla de ruedas"],
+  "The dark theme, with the accessible stations.":
+    ["어두운 테마와 휠체어로 이용할 수 있는 역들입니다.", "深色主题，并标出无障碍车站。", "ダークテーマと、バリアフリー対応の駅。", "El tema oscuro, con las estaciones accesibles."],
+  "Previous screenshot":
+    ["이전 스크린샷", "上一张截图", "前のスクリーンショット", "Captura anterior"],
+  "Next screenshot":
+    ["다음 스크린샷", "下一张截图", "次のスクリーンショット", "Captura siguiente"],
+  "Pause or continue":
+    ["일시 정지 또는 계속", "暂停或继续", "一時停止または再開", "Pausar o continuar"],
+  "The trains and alerts in the screenshots are real. The bus positions are simulated from the MTA schedule.":
+    ["스크린샷의 열차와 알림은 실제 정보입니다. 버스 위치는 MTA 시간표를 바탕으로 시뮬레이션한 것입니다.", "截图中的列车和通知均为真实数据，公交车位置则是根据 MTA 时刻表模拟的。", "スクリーンショットの電車と運行情報は実際のものです。バスの位置は MTA の時刻表に基づくシミュレーションです。", "Los trenes y los avisos de las capturas son reales. Las posiciones de los autobuses están simuladas a partir del horario de la MTA."],
+  "Live map":
+    ["실시간 지도", "实时地图", "ライブマップ", "Mapa en vivo"],
+  "All subway lines side by side in their own colors, with the trains moving between the stations.":
+    ["모든 지하철 노선이 고유한 색으로 나란히 표시되고, 열차가 역 사이를 움직입니다.", "所有地铁线路以各自的颜色并排显示，列车在车站之间移动。", "すべての地下鉄路線がそれぞれの色で並んで表示され、電車が駅の間を動きます。", "Todas las líneas de metro, una junto a otra y cada una con su color, con los trenes moviéndose entre las estaciones."],
+  "More than 300 bus routes in the five boroughs, each in its own color, with every stop.":
+    ["뉴욕시 5개 자치구의 버스 노선 300개 이상을 노선별 색상과 모든 정류장으로 표시합니다.", "五个行政区的 300 多条公交线路，每条都有自己的颜色，并显示所有车站。", "市内 5 区の 300 を超えるバス系統を、系統ごとの色とすべてのバス停とともに表示します。", "Más de 300 rutas de autobús en los cinco distritos, cada una con su color y con todas sus paradas."],
+  "Click a train or a bus for its details and the alerts of its line. Up to five windows can stay open, each joined to its train or bus by a line.":
+    ["열차나 버스를 클릭하면 상세 정보와 해당 노선의 알림이 나옵니다. 창은 다섯 개까지 열어 둘 수 있으며, 각 창은 해당 열차나 버스와 선으로 이어집니다.", "点击列车或公交车，可查看其详情和所在线路的通知。最多可同时打开五个窗口，每个窗口都用一条线与对应的列车或公交车相连。", "電車やバスをクリックすると、詳細とその路線の運行情報が表示されます。ウィンドウは 5 つまで開いておくことができ、それぞれ対応する電車やバスと線で結ばれます。", "Haz clic en un tren o un autobús para ver sus detalles y los avisos de su línea. Pueden quedar abiertas hasta cinco ventanas, cada una unida a su tren o autobús por una línea."],
+  "Show only the lines, routes, boroughs or single buses you care about.":
+    ["관심 있는 지하철 노선, 버스 노선, 자치구 또는 특정 버스만 표시할 수 있습니다.", "可以只显示您关心的地铁线、公交线路、行政区或某几辆公交车。", "見たい路線、バス系統、区、または特定のバスだけを表示できます。", "Muestra solo las líneas, las rutas, los distritos o los autobuses concretos que te interesan."],
+  "Tag a bus: it sends out rings on the map, and one click in the list brings you back to it.":
+    ["버스에 태그를 달면 지도에서 그 버스 주위로 물결이 퍼지고, 목록에서 한 번만 클릭하면 다시 그 버스로 이동합니다.", "标记一辆公交车后，它会在地图上发出一圈圈波纹；在列表中点一下，即可回到它的位置。", "バスにタグを付けると、地図上でそのバスから波紋が広がります。一覧を 1 回クリックすれば、いつでもそのバスに戻れます。", "Marca un autobús: emitirá ondas en el mapa y, con un clic en la lista, volverás a él."],
+  "Late buses":
+    ["늦은 버스", "晚点公交车", "遅れているバス", "Autobuses retrasados"],
+  "The app compares every bus with the MTA schedule and lists those that are five minutes late or more, by borough.":
+    ["모든 버스를 MTA 시간표와 비교해 5분 이상 늦은 버스를 자치구별로 보여 줍니다.", "应用会将每辆公交车与 MTA 时刻表对比，并按行政区列出晚点五分钟及以上的车辆。", "すべてのバスを MTA の時刻表と比べ、5 分以上遅れているバスを区ごとに一覧表示します。", "La aplicación compara cada autobús con el horario de la MTA y muestra, por distrito, los que llevan cinco minutos o más de retraso."],
+  "Click a late bus to see on the map where it is and where it should be now.":
+    ["늦은 버스를 클릭하면 현재 위치와 지금 있어야 할 위치가 지도에 나타납니다.", "点击一辆晚点的公交车，即可在地图上查看它的当前位置和此刻应在的位置。", "遅れているバスをクリックすると、現在の位置と本来いるはずの位置が地図に表示されます。", "Haz clic en un autobús retrasado para ver en el mapa dónde está y dónde debería estar ahora."],
+  "Search for several routes at once, select single buses, or take all late buses of a borough.":
+    ["여러 노선을 한 번에 검색하거나, 버스를 하나씩 고르거나, 한 자치구의 늦은 버스를 모두 선택할 수 있습니다.", "可以一次搜索多条线路、逐辆选择公交车，或选择某个行政区的所有晚点公交车。", "複数の系統をまとめて検索したり、バスを 1 台ずつ選んだり、区内の遅れているバスをすべて選んだりできます。", "Busca varias rutas a la vez, selecciona autobuses concretos o elige todos los retrasados de un distrito."],
+  "Trips, stops and alerts":
+    ["길찾기, 정류장, 알림", "行程、车站和通知", "経路、停留所、運行情報", "Viajes, paradas y avisos"],
+  "Trip planner for subway, bus, or both: between stations or addresses, leaving now, leaving later or arriving by a time.":
+    ["지하철, 버스, 또는 둘 다 이용하는 길찾기: 역이나 주소를 입력하고, 지금 출발, 나중에 출발, 도착 시각 지정 중에서 고릅니다.", "支持地铁、公交车或两者结合的行程规划：可输入车站或地址，选择现在出发、稍后出发或指定到达时间。", "地下鉄、バス、または両方を使う経路検索：駅や住所を指定し、今すぐ出発、後で出発、到着時刻の指定から選べます。", "Planificador de viajes en metro, autobús o ambos: entre estaciones o direcciones, saliendo ahora, saliendo más tarde o llegando antes de una hora."],
+  "Every bus route with its directions and stops, and every stop with the minutes and miles to the next buses.":
+    ["모든 버스 노선의 방향과 정류장, 그리고 정류장마다 다음 버스까지 남은 시간(분)과 거리(마일)를 볼 수 있습니다.", "每条公交线路的方向和车站，以及每个车站距下一班车的分钟数和英里数。", "すべてのバス系統の方面と停留所、そして各停留所に次のバスが着くまでの時間（分）と距離（マイル）がわかります。", "Todas las rutas de autobús con sus sentidos y paradas, y cada parada con los minutos y las millas que faltan para los próximos autobuses."],
+  "Routes and stops you use often can be saved as favorites.":
+    ["자주 이용하는 노선과 정류장을 즐겨찾기로 저장할 수 있습니다.", "常用的线路和车站可以保存到收藏夹。", "よく使う系統や停留所をお気に入りに保存できます。", "Puedes guardar como favoritas las rutas y paradas que más usas."],
+  "Service alerts for the subway, the buses and planned work. Click one, and its line lights up on the map.":
+    ["지하철과 버스의 운행 알림, 예정된 공사 정보를 제공합니다. 알림을 클릭하면 해당 노선이 지도에서 강조 표시됩니다.", "提供地铁、公交车的运营通知和计划施工信息。点击一条通知，相关线路就会在地图上高亮显示。", "地下鉄とバスの運行情報、予定されている工事の情報を表示します。クリックすると、対象の路線が地図上で強調表示されます。", "Avisos del servicio de metro y autobuses, y de las obras previstas. Haz clic en uno y su línea se iluminará en el mapa."],
+  "The nearest stations with their next trains, and links to the official maps and schedules as PDF.":
+    ["가까운 역과 다음 열차를 볼 수 있고, 공식 지도와 시간표 PDF 링크도 있습니다.", "显示最近的车站及其下一班列车，并提供官方地图和时刻表的 PDF 链接。", "最寄り駅と次の電車を表示します。公式の路線図と時刻表（PDF）へのリンクもあります。", "Las estaciones más cercanas con sus próximos trenes, y enlaces a los mapas y horarios oficiales en PDF."],
+  "The map your way":
+    ["내 방식대로 보는 지도", "按您的方式使用地图", "地図を自分好みに", "El mapa a tu manera"],
+  "Turn, move and zoom the map with the mouse or the keyboard. The labels stay upright.":
+    ["마우스나 키보드로 지도를 돌리고, 움직이고, 확대·축소할 수 있습니다. 글자는 항상 똑바로 표시됩니다.", "用鼠标或键盘旋转、移动和缩放地图，文字始终保持正向。", "マウスやキーボードで地図を回転、移動、拡大・縮小できます。文字は常に正しい向きで表示されます。", "Gira, mueve y amplía el mapa con el ratón o el teclado. Los rótulos siempre quedan derechos."],
+  "Show or hide the names of stations, stops and streets, restaurants and stores, wheelchair symbols, and the tracks of the Long Island Rail Road.":
+    ["역, 정류장, 거리 이름과 식당, 상점, 휠체어 기호, 롱아일랜드 철도(LIRR) 선로를 표시하거나 숨길 수 있습니다.", "可以显示或隐藏地铁站、公交站和街道的名称、餐馆和商店、轮椅标志，以及长岛铁路（LIRR）的轨道。", "駅名、停留所名、通りの名前、レストランや店舗、車いすマーク、ロングアイランド鉄道（LIRR）の線路の表示を切り替えられます。", "Muestra u oculta los nombres de estaciones, paradas y calles, los restaurantes y tiendas, los símbolos de silla de ruedas y las vías del ferrocarril de Long Island (LIRR)."],
+  "Light and dark theme.":
+    ["밝은 테마와 어두운 테마.", "浅色和深色主题。", "ライトテーマとダークテーマ。", "Temas claro y oscuro."],
+  "Without a connection the map keeps running, says that it is offline, and estimates where the trains are.":
+    ["인터넷 연결이 끊겨도 지도는 계속 작동합니다. 오프라인 상태임을 알리고 열차 위치를 추정해 보여 줍니다.", "没有网络时，地图仍会继续运行，提示当前为离线状态，并估算列车的位置。", "接続が切れても地図は動き続けます。オフラインであることを知らせ、電車の位置を推定して表示します。", "Sin conexión, el mapa sigue funcionando, indica que está sin conexión y estima dónde están los trenes."],
+  "Your favorites and settings are stored only in your browser.":
+    ["즐겨찾기와 설정은 사용 중인 브라우저에만 저장됩니다.", "收藏和设置只保存在您的浏览器中。", "お気に入りと設定は、お使いのブラウザにだけ保存されます。", "Tus favoritos y ajustes se guardan solo en tu navegador."],
+  "The data comes from the MTA and is renewed every 30 seconds. In between, the app works out where a train or a bus is by now.":
+    ["데이터는 MTA에서 제공하며 30초마다 갱신됩니다. 그 사이에는 앱이 열차와 버스의 현재 위치를 계산합니다.", "数据来自 MTA，每 30 秒更新一次。两次更新之间，由应用推算列车或公交车的当前位置。", "データは MTA が提供するもので、30 秒ごとに更新されます。その間は、アプリが電車やバスの現在位置を計算します。", "Los datos provienen de la MTA y se renuevan cada 30 segundos. Entre una actualización y otra, la aplicación calcula dónde está cada tren o autobús."],
+  "If there is no live data of the buses, the app shows simulated ones and says so.":
+    ["버스의 실시간 데이터가 없으면 시뮬레이션한 버스를 표시하고 그 사실을 알려 줍니다.", "如果没有公交车的实时数据，应用会显示模拟的公交车并加以说明。", "バスのライブデータがないときは、シミュレーションのバスを表示し、その旨を知らせます。", "Si no hay datos en vivo de los autobuses, la aplicación muestra autobuses simulados y lo indica."],
+  "The Long Island Rail Road is shown with its tracks and stations, but without trains, and it is not part of the trip planner.":
+    ["롱아일랜드 철도(LIRR)는 선로와 역만 표시되며, 열차는 나오지 않고 길찾기에도 포함되지 않습니다.", "长岛铁路（LIRR）只显示轨道和车站，不显示列车，也不包含在行程规划中。", "ロングアイランド鉄道（LIRR）は線路と駅だけを表示します。電車は表示されず、経路検索の対象にもなりません。", "El ferrocarril de Long Island (LIRR) aparece con sus vías y estaciones, pero sin trenes, y no forma parte del planificador de viajes."],
+  "The app is in English.":
+    ["앱은 영어로 제공됩니다.", "应用界面为英文。", "アプリの表示は英語です。", "La aplicación está en inglés."],
+  "Transit data from the MTA. Map by OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors. The app is not affiliated with the MTA.":
+    ["교통 데이터: MTA. 지도: OpenFreeMap, © OpenMapTiles, 데이터 © OpenStreetMap 기여자. 이 앱은 MTA와 관련이 없습니다.", "交通数据来自 MTA。地图：OpenFreeMap，© OpenMapTiles，数据 © OpenStreetMap 贡献者。本应用与 MTA 没有任何关联。", "交通データ：MTA。地図：OpenFreeMap、© OpenMapTiles、データ © OpenStreetMap contributors。このアプリは MTA とは関係ありません。", "Datos de transporte de la MTA. Mapa de OpenFreeMap, © OpenMapTiles, datos © colaboradores de OpenStreetMap. La aplicación no está afiliada a la MTA."],
+  "A current web browser with JavaScript, on a computer or a phone":
+    ["JavaScript를 사용할 수 있는 최신 웹 브라우저(컴퓨터 또는 휴대전화)", "支持 JavaScript 的新版网页浏览器（电脑或手机）", "JavaScript が使える最新のウェブブラウザ（パソコンまたはスマートフォン）", "Un navegador web actual con JavaScript, en un ordenador o un teléfono"],
+  "NYC Transit Live, by Keith Kim, 2026":
+    ["NYC Transit Live, Keith Kim 제작, 2026", "NYC Transit Live，Keith Kim 开发，2026", "NYC Transit Live、Keith Kim 制作、2026", "NYC Transit Live, de Keith Kim, 2026"],
+  "NYC Transit Live | Keith Kim":
+    ["NYC Transit Live | Keith Kim", "NYC Transit Live | Keith Kim", "NYC Transit Live | Keith Kim", "NYC Transit Live | Keith Kim"],
+  "NYC Transit Live: the New York City subway and buses on one live map in the browser, with late buses, service alerts and a trip planner.":
+    ["NYC Transit Live: 뉴욕 지하철과 버스를 브라우저의 실시간 지도 하나에서. 늦은 버스, 운행 알림, 길찾기 제공.", "NYC Transit Live：在浏览器中用一张实时地图查看纽约地铁和公交车，并提供晚点公交、运营通知和行程规划。", "NYC Transit Live：ニューヨークの地下鉄とバスをブラウザの 1 枚のライブマップで。遅れているバス、運行情報、経路検索にも対応。", "NYC Transit Live: el metro y los autobuses de Nueva York en un solo mapa en vivo en el navegador, con autobuses retrasados, avisos del servicio y un planificador de viajes."],
   "Close":
     ["닫기", "关闭", "閉じる", "Cerrar"],
   "Screenshot at full size":
