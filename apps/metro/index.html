@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-T3XW45JLF0"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-T3XW45JLF0');
+	</script>
+	<script>
+	(function(){try{var v=localStorage.getItem('apps-theme');if(v==='light'||v==='dark')document.documentElement.setAttribute('data-theme',v);}catch(e){}})();
+	</script>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="NYC Transit Live: the New York City subway and buses on one live map in the browser, with late buses, service alerts and a trip planner.">
+	<title>NYC Transit Live | Keith Kim</title>
+	<link rel="icon" href="/favicon.ico">
+	<link rel="stylesheet" href="/apps/assets/apps.css">
+	<link rel="stylesheet" href="/apps/assets/transitions.css">
+	<script src="/apps/assets/transitions.js"></script>
+	<link rel="stylesheet" href="/assets/i18n/i18n.css">
+	<script src="/assets/i18n/translations.js"></script>
+	<script src="/assets/i18n/i18n.js"></script>
+	<style>
+	/* Screenshots one at a time, in the same place. Without scripts they stay two to a row. */
+	.slides .shots { display: grid; grid-template-columns: 1fr; gap: 0; margin-bottom: 0.6rem; }
+	.slides figure { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.6s, visibility 0.6s; }
+	.slides figure.on { opacity: 1; visibility: visible; }
+	.slides .shots figure img { max-height: none; width: 100%; }
+	.slide-bar { display: none; align-items: center; justify-content: center; gap: 0.35rem; margin-bottom: 1.6rem; }
+	.slides .slide-bar { display: flex; }
+	.slide-bar button { display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--muted); cursor: pointer; }
+	.slide-bar button:hover { color: var(--text); background: var(--well); }
+	.slide-bar button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+	.slide-bar svg { width: 16px; height: 16px; }
+	.slide-dots { display: flex; }
+	.slide-dots button { width: 24px; height: 34px; border: 0; }
+	.slide-dots button::before { content: ""; width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--muted); }
+	.slide-dots button:hover { background: none; }
+	.slide-dots button[aria-current="true"]::before { background: var(--accent); border-color: var(--accent); }
+	.slide-play .play, .slide-play.paused .pause { display: none; }
+	.slide-play.paused .play { display: block; }
+	@media (prefers-reduced-motion: reduce) { .slides figure { transition: none; } }
+	</style>
+</head>
+<body>
+
+	<nav class="site-nav">
+		<span class="brand"><a href="/">Keith Kim</a><span class="sep">&middot;</span><a href="/apps/">Apps</a><span class="sep">&middot;</span><span class="current">NYC Transit Live</span></span>
+		<div class="nav-links">
+			<a href="/">Home</a>
+			<a href="/apps/">Apps</a>
+			<a href="https://blog.keithkim.com" target="_blank" rel="noopener">Blog</a>
+			<a href="https://github.com/keithkim" target="_blank" rel="noopener">GitHub</a>
+			<div class="theme-switch" role="group" aria-label="Theme">
+				<button type="button" data-mode="system" aria-pressed="true" title="System theme" aria-label="System theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></button>
+				<button type="button" data-mode="light" aria-pressed="false" title="Light theme" aria-label="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+				<button type="button" data-mode="dark" aria-pressed="false" title="Dark theme" aria-label="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+			</div>
+		</div>
+	</nav>
+
+	<main class="page">
+		<h1><img class="app-icon" src="/apps/metro/icon.svg" alt="" aria-hidden="true">NYC Transit Live</h1>
+		<p class="lede">The New York City subway and buses on one live map in the browser, with late buses, service alerts and a trip planner.</p>
+		<p>The trains move along their lines as the MTA reports them. Click a train or a bus to see where it is going and whether something is wrong on its line, or let the app plan your trip.</p>
+		<div class="meta chips">
+			<span><span class="platform-icon" style="--icon:url(/apps/assets/icons/web.svg)" aria-hidden="true"></span>Web browser</span>
+			<span>Free</span>
+			<span>Can be installed as an app</span>
+			<span>No account</span>
+		</div>
+
+		<a class="store-button" href="https://metro.keithkim.com/" target="_blank" rel="noopener">Open NYC Transit Live &rarr;</a>
+
+		<h2>Video</h2>
+		<iframe src="https://www.youtube-nocookie.com/embed/Awp5W-Ds014" title="NYC Transit Live: a five-minute tour" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:1px solid var(--rule);margin-bottom:1rem" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+
+		<h2>Screenshots</h2>
+		<div id="slides" role="group" aria-label="Screenshots">
+		<div class="shots">
+		<figure>
+			<img src="/apps/metro/images/screenshot-1.jpg" alt="Live subway trains between Manhattan and Queens" width="1920" height="1080">
+			<figcaption>The subway with its live trains.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/metro/images/screenshot-2.jpg" alt="Buses in Midtown Manhattan, with the window of a bus on route M42" width="1920" height="1080" loading="lazy">
+			<figcaption>Buses in Midtown. Every route has its own color.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/metro/images/screenshot-3.jpg" alt="The list of late buses in Brooklyn, and a dotted line from a bus to where it should be" width="1920" height="1080" loading="lazy">
+			<figcaption>Late buses in Brooklyn, and where one of them should be now.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/metro/images/screenshot-4.jpg" alt="A planned trip from Bowling Green to Lexington Av/63 St on the map" width="1920" height="1080" loading="lazy">
+			<figcaption>A trip by subway, bus, or both.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/metro/images/screenshot-5.jpg" alt="The list of service alerts, with the lines 2 and 5 highlighted on the map" width="1920" height="1080" loading="lazy">
+			<figcaption>A service alert lights up its lines.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/metro/images/screenshot-6.jpg" alt="A bus stop on 42nd Street with the next bus and the routes that stop there" width="1920" height="1080" loading="lazy">
+			<figcaption>The next buses at a stop.</figcaption>
+		</figure>
+		<figure>
+			<img src="/apps/metro/images/screenshot-7.jpg" alt="The live subway map in the dark theme with wheelchair symbols" width="1920" height="1080" loading="lazy">
+			<figcaption>The dark theme, with the accessible stations.</figcaption>
+		</figure>
+		</div>
+		<div class="slide-bar">
+			<button type="button" class="slide-prev" title="Previous screenshot" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+			<div class="slide-dots"></div>
+			<button type="button" class="slide-next" title="Next screenshot" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+			<button type="button" class="slide-play" title="Pause or continue" aria-label="Pause or continue"><svg class="pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg><svg class="play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg></button>
+		</div>
+		</div>
+		<p class="note">The trains and alerts in the screenshots are real. The bus positions are simulated from the MTA schedule.</p>
+
+		<h2>Live map</h2>
+		<ul>
+			<li>All subway lines side by side in their own colors, with the trains moving between the stations.</li>
+			<li>More than 300 bus routes in the five boroughs, each in its own color, with every stop.</li>
+			<li>Click a train or a bus for its details and the alerts of its line. Up to five windows can stay open, each joined to its train or bus by a line.</li>
+			<li>Show only the lines, routes, boroughs or single buses you care about.</li>
+			<li>Tag a bus: it sends out rings on the map, and one click in the list brings you back to it.</li>
+		</ul>
+
+		<h2>Late buses</h2>
+		<ul>
+			<li>The app compares every bus with the MTA schedule and lists those that are five minutes late or more, by borough.</li>
+			<li>Click a late bus to see on the map where it is and where it should be now.</li>
+			<li>Search for several routes at once, select single buses, or take all late buses of a borough.</li>
+		</ul>
+
+		<h2>Trips, stops and alerts</h2>
+		<ul>
+			<li>Trip planner for subway, bus, or both: between stations or addresses, leaving now, leaving later or arriving by a time.</li>
+			<li>Every bus route with its directions and stops, and every stop with the minutes and miles to the next buses.</li>
+			<li>Routes and stops you use often can be saved as favorites.</li>
+			<li>Service alerts for the subway, the buses and planned work. Click one, and its line lights up on the map.</li>
+			<li>The nearest stations with their next trains, and links to the official maps and schedules as PDF.</li>
+		</ul>
+
+		<h2>The map your way</h2>
+		<ul>
+			<li>Turn, move and zoom the map with the mouse or the keyboard. The labels stay upright.</li>
+			<li>Show or hide the names of stations, stops and streets, restaurants and stores, wheelchair symbols, and the tracks of the Long Island Rail Road.</li>
+			<li>Light and dark theme.</li>
+			<li>Without a connection the map keeps running, says that it is offline, and estimates where the trains are.</li>
+		</ul>
+
+		<h2>Good to know</h2>
+		<ul>
+			<li>Your favorites and settings are stored only in your browser.</li>
+			<li>The data comes from the MTA and is renewed every 30 seconds. In between, the app works out where a train or a bus is by now.</li>
+			<li>If there is no live data of the buses, the app shows simulated ones and says so.</li>
+			<li>The Long Island Rail Road is shown with its tracks and stations, but without trains, and it is not part of the trip planner.</li>
+			<li>The app is in English.</li>
+			<li>Transit data from the MTA. Map by OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors. The app is not affiliated with the MTA.</li>
+		</ul>
+
+		<h2>Requirements</h2>
+		<ul>
+			<li>A current web browser with JavaScript, on a computer or a phone</li>
+		</ul>
+
+		<p class="note" style="margin-top:2rem">Appearance follows your system setting. Use the icons at the top to choose Light or Dark.</p>
+	</main>
+
+	<footer class="site-footer">
+		<p>NYC Transit Live, by Keith Kim, 2026</p>
+	</footer>
+
+	<script src="/apps/assets/apps.js"></script>
+	<script>
+	/* The screenshots change every 5 seconds. They wait while the pointer or the keyboard is on them,
+	   while one is open at full size, and when the visitor's system asks for less motion. */
+	(function () {
+		var box = document.getElementById('slides'), figures = box.querySelectorAll('figure');
+		var dots = box.querySelector('.slide-dots'), play = box.querySelector('.slide-play');
+		var now = 0, timer = null, paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+		function show(i) {
+			now = (i + figures.length) % figures.length;
+			for (var k = 0; k < figures.length; k++) {
+				figures[k].classList.toggle('on', k === now);
+				dots.children[k].setAttribute('aria-current', k === now ? 'true' : 'false');
+			}
+			restart();
+		}
+		function busy() {
+			return document.hidden || box.querySelector('.shots:hover, .shots :focus-visible') || document.querySelector('.lightbox.open');
+		}
+		function restart() {
+			clearInterval(timer);
+			timer = paused ? null : setInterval(function () { if (!busy()) show(now + 1); }, 5000);
+		}
+		function setPaused(on) {
+			paused = on;
+			play.classList.toggle('paused', on);
+			restart();
+		}
+
+		for (var i = 0; i < figures.length; i++) (function (n) {
+			var b = document.createElement('button');
+			b.type = 'button';
+			b.setAttribute('aria-label', (window.t ? window.t('Screenshot') : 'Screenshot') + ' ' + (n + 1));
+			b.addEventListener('click', function () { show(n); });
+			dots.appendChild(b);
+		})(i);
+		box.querySelector('.slide-prev').addEventListener('click', function () { show(now - 1); });
+		box.querySelector('.slide-next').addEventListener('click', function () { show(now + 1); });
+		play.addEventListener('click', function () { setPaused(!paused); });
+		box.classList.add('slides');
+		show(0);
+		setPaused(paused);
+	})();
+	</script>
+</body>
+</html>
