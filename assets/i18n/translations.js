@@ -588,8 +588,8 @@ window.I18N = {
     ["Little Token Meter | Keith Kim", "Little Token Meter | Keith Kim", "Little Token Meter | Keith Kim", "Little Token Meter | Keith Kim"],
   "Little Token Meter: a free Windows app that shows your Claude, Codex, Cursor, Antigravity and Grok usage limits in one window.":
     ["Little Token Meter: Claude, Codex, Cursor, Antigravity, Grok의 사용 한도를 한 창에서 보여 주는 무료 Windows 앱.", "Little Token Meter：免费的 Windows 应用，在一个窗口中显示 Claude、Codex、Cursor、Antigravity 和 Grok 的用量限额。", "Little Token Meter：Claude、Codex、Cursor、Antigravity、Grok の利用上限を 1 つのウィンドウで表示する無料の Windows アプリ。", "Little Token Meter: una aplicación gratuita para Windows que muestra tus límites de uso de Claude, Codex, Cursor, Antigravity y Grok en una ventana."],
-  "A 3D driving and racing game that runs in the browser, on the real streets of Seoul, Manhattan, Paris and Los Angeles, or on a route between two addresses you choose.":
-    ["서울, 맨해튼, 파리, 로스앤젤레스의 실제 도로나 직접 고른 두 주소 사이의 경로를 달리는 브라우저용 3D 운전·레이싱 게임입니다.", "一款在浏览器中运行的 3D 驾驶与赛车游戏，可以行驶在首尔、曼哈顿、巴黎和洛杉矶的真实街道上，也可以行驶在您选择的两个地址之间的路线上。", "ブラウザで動く 3D のドライブ・レースゲームです。ソウル、マンハッタン、パリ、ロサンゼルスの実際の道路や、自分で選んだ 2 つの住所を結ぶルートを走れます。", "Un juego de conducción y carreras en 3D que funciona en el navegador, por las calles reales de Seúl, Manhattan, París y Los Ángeles, o por una ruta entre dos direcciones que tú elijas."],
+  "A 3D driving and racing game that runs in the browser, on the real streets of Seoul, Manhattan, Paris and Los Angeles, all around the islands of Jeju and Oʻahu (Hawaii), or on a route between two addresses you choose.":
+    ["서울, 맨해튼, 파리, 로스앤젤레스, 제주도와 하와이 오아후섬의 실제 도로나 직접 고른 두 주소 사이의 경로를 달리는 브라우저용 3D 운전·레이싱 게임입니다.", "一款在浏览器中运行的 3D 驾驶与赛车游戏，可以行驶在首尔、曼哈顿、巴黎、洛杉矶以及济州岛和夏威夷瓦胡岛的真实道路上，也可以行驶在您选择的两个地址之间的路线上。", "ブラウザで動く 3D のドライブ・レースゲームです。ソウル、マンハッタン、パリ、ロサンゼルス、済州島、ハワイのオアフ島の実際の道路や、自分で選んだ 2 つの住所を結ぶルートを走れます。", "Un juego de conducción y carreras en 3D que funciona en el navegador, por las calles reales de Seúl, Manhattan, París y Los Ángeles, por las islas de Jeju y Oahu (Hawái), o por una ruta entre dos direcciones que tú elijas."],
   "I made it to drive a route on screen and get familiar with the road before a real trip. The races and the arcade games came later. The streets come from map data; most details of the buildings are the computer's guess.":
     ["실제로 길을 나서기 전에 화면에서 경로를 미리 달려 보며 길을 익히려고 만들었습니다. 레이스와 아케이드 게임은 나중에 더했습니다. 도로는 지도 데이터를 따르지만, 건물의 세부 모습은 대부분 컴퓨터가 추측한 것입니다.", "我做这个游戏，是为了在真正出行之前先在屏幕上开一遍路线，熟悉道路。赛车和街机模式是后来加上的。街道来自地图数据，建筑的细节大多由电脑推测。", "実際に出かける前に、画面上でルートを走って道に慣れるために作りました。レースとアーケードゲームは後から加えたものです。道路は地図データに基づきますが、建物の細部の多くはコンピューターの推測です。", "Lo hice para recorrer una ruta en pantalla y conocer el camino antes de un viaje real. Las carreras y los juegos arcade llegaron después. Las calles proceden de datos cartográficos; la mayoría de los detalles de los edificios son suposiciones del ordenador."],
   "Web browser":
@@ -598,22 +598,40 @@ window.I18N = {
     ["설치와 계정 불필요", "无需安装，无需账号", "インストール・アカウント不要", "Sin instalación ni cuenta"],
   "Play Town Racer →":
     ["Town Racer 플레이 →", "开始玩 Town Racer →", "Town Racer をプレイ →", "Jugar a Town Racer →"],
+  "Video":
+    ["동영상", "视频", "動画", "Vídeo"],
+  "Town Racer gameplay":
+    ["Town Racer 플레이 영상", "Town Racer 游戏画面", "Town Racer のプレイ動画", "Partida de Town Racer"],
+  "Choosing a car in Town Racer":
+    ["Town Racer의 자동차 선택 화면", "在 Town Racer 中选择汽车", "Town Racer の車選択画面", "Elección de coche en Town Racer"],
+  "Choosing a game in Town Racer":
+    ["Town Racer의 게임 선택 화면", "在 Town Racer 中选择游戏", "Town Racer のゲーム選択画面", "Elección de juego en Town Racer"],
+  "Five ways to play.":
+    ["다섯 가지 게임 모드.", "五种玩法。", "5 つの遊び方。", "Cinco modos de juego."],
+  "A red sports car in a race in New York in Town Racer":
+    ["Town Racer의 뉴욕 레이스에서 달리는 빨간 스포츠카", "Town Racer 纽约比赛中的红色跑车", "Town Racer のニューヨークのレースを走る赤いスポーツカー", "Un deportivo rojo en una carrera en Nueva York en Town Racer"],
+  "A race near Times Square in New York.":
+    ["뉴욕 타임스 스퀘어 부근의 레이스.", "纽约时报广场附近的比赛。", "ニューヨーク、タイムズスクエア付近でのレース。", "Una carrera cerca de Times Square, en Nueva York."],
+  "A race in Paris.":
+    ["파리에서의 레이스.", "巴黎的比赛。", "パリでのレース。", "Una carrera en París."],
+  "A damaged Hummer firing at a tank in Machine War in Town Racer":
+    ["Town Racer의 기계 전쟁에서 탱크를 향해 사격하는 부서진 험머", "Town Racer 机器战争中，受损的悍马向坦克开火", "Town Racer のマシン戦争で戦車を撃つ傷ついたハマー", "Un Hummer dañado dispara a un tanque en Guerra de máquinas, en Town Racer"],
+  "Machine War: a tank on a Manhattan avenue.":
+    ["기계 전쟁: 맨해튼 대로에 나타난 탱크.", "机器战争：曼哈顿大道上的坦克。", "マシン戦争：マンハッタンの大通りに現れた戦車。", "Guerra de máquinas: un tanque en una avenida de Manhattan."],
+  "A destroyed rival and the money it left on a street in Paris in Town Racer":
+    ["Town Racer의 파리 거리에서 파괴된 상대 차와 떨어진 돈", "Town Racer 中，巴黎街头被摧毁的对手和散落的钱", "Town Racer のパリの通りで破壊されたライバルと残されたお金", "Un rival destruido y el dinero que dejó en una calle de París en Town Racer"],
+  "Compete: a beaten rival leaves money in the street.":
+    ["경쟁: 쓰러진 상대가 거리에 돈을 남깁니다.", "竞争：被击败的对手会把钱留在街上。", "競争：倒したライバルは通りにお金を残します。", "Competir: un rival derrotado deja dinero en la calle."],
+  "A blue car following turn-by-turn directions in San Francisco in Town Racer":
+    ["Town Racer에서 길 안내에 따라 샌프란시스코를 달리는 파란 자동차", "Town Racer 中，一辆蓝色汽车按导航行驶在旧金山", "Town Racer で道案内に従ってサンフランシスコを走る青い車", "Un coche azul sigue las indicaciones por San Francisco en Town Racer"],
+  "Your own route, here in San Francisco.":
+    ["나만의 경로. 여기는 샌프란시스코입니다.", "您自己的路线，这里是旧金山。", "自分で決めたルート。ここはサンフランシスコ。", "Tu propia ruta, aquí en San Francisco."],
   "Town Racer title screen":
     ["Town Racer 시작 화면", "Town Racer 标题画面", "Town Racer のタイトル画面", "Pantalla de título de Town Racer"],
   "The title screen.":
     ["시작 화면입니다.", "标题画面。", "タイトル画面。", "La pantalla de título."],
-  "Choosing a city on the world map in Town Racer":
-    ["Town Racer의 세계 지도에서 도시 선택", "在 Town Racer 的世界地图上选择城市", "Town Racer の世界地図で都市を選ぶ画面", "Elección de ciudad en el mapamundi de Town Racer"],
-  "Four cities to choose from on the world map.":
-    ["세계 지도에서 네 도시 중 하나를 고릅니다.", "在世界地图上从四座城市中选择。", "世界地図で 4 つの都市から選びます。", "Cuatro ciudades para elegir en el mapamundi."],
-  "A red sports car on a Manhattan avenue in Town Racer":
-    ["Town Racer에서 맨해튼 대로에 있는 빨간 스포츠카", "Town Racer 中曼哈顿大道上的红色跑车", "Town Racer でマンハッタンの大通りにいる赤いスポーツカー", "Un deportivo rojo en una avenida de Manhattan en Town Racer"],
-  "Free drive in Manhattan.":
-    ["맨해튼에서 자유 주행.", "在曼哈顿自由驾驶。", "マンハッタンでのフリードライブ。", "Conducción libre en Manhattan."],
   "A race in Paris in Town Racer":
     ["Town Racer의 파리 레이스", "Town Racer 中的巴黎比赛", "Town Racer のパリでのレース", "Una carrera en París en Town Racer"],
-  "A race near the Champs-Élysées in Paris.":
-    ["파리 샹젤리제 부근의 레이스.", "巴黎香榭丽舍大街附近的比赛。", "パリ、シャンゼリゼ付近でのレース。", "Una carrera cerca de los Campos Elíseos de París."],
   "Ways to play":
     ["게임 모드", "玩法", "遊び方", "Modos de juego"],
   "Your own route: enter two addresses in the same country, up to 200 miles apart by road, and drive between them with turn-by-turn directions.":
@@ -624,8 +642,8 @@ window.I18N = {
     ["경쟁: 5분 동안 돈을 가장 많이 모으면 이깁니다. 다른 차를 공격하면 경찰이 쫓아옵니다.", "竞争：五分钟内收集最多的钱。攻击其他车辆会招来警察追捕。", "競争：5 分間で最も多くのお金を集めます。ほかの車を攻撃すると警察に追われます。", "Competir: cinco minutos para reunir la mayor cantidad de dinero. Si atacas a otros coches, la policía irá a por ti."],
   "Machine war: missions against rogue drones, robots and tanks, together with the other players.":
     ["기계 전쟁: 다른 플레이어와 함께 폭주한 드론, 로봇, 탱크에 맞서는 임무입니다.", "机器战争：与其他玩家一起对抗失控的无人机、机器人和坦克。", "マシン戦争：ほかのプレイヤーと協力し、暴走したドローン、ロボット、戦車と戦うミッションです。", "Guerra de máquinas: misiones contra drones, robots y tanques rebeldes, junto a los demás jugadores."],
-  "Free drive: go anywhere in the city.":
-    ["자유 주행: 도시 어디든 달립니다.", "自由驾驶：在城市里随意行驶。", "フリードライブ：街の中を自由に走ります。", "Conducción libre: ve a cualquier parte de la ciudad."],
+  "Free drive: go anywhere in the city or on the island.":
+    ["자유 주행: 도시나 섬 어디든 달립니다.", "自由驾驶：在城市或岛上随意行驶。", "フリードライブ：街や島の中を自由に走ります。", "Conducción libre: ve a cualquier parte de la ciudad o de la isla."],
   "Cars and controls":
     ["자동차와 조작", "车辆与操控", "車と操作", "Coches y controles"],
   "Seven cars, each in seven colours.":
